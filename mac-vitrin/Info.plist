@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>app.passby.vitrin</string>
+	<key>CFBundleName</key>
+	<string>Passby Vitrin</string>
+	<key>CFBundleDisplayName</key>
+	<string>Passby Vitrin</string>
+	<key>CFBundleExecutable</key>
+	<string>PassbyVitrin</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>tr</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Passby Vitrin, bu Mac'i bir akıllı vitrin ekranı gibi Bluetooth ile yayınlar; yakındaki Passby uygulamaları onu bulup güvenli şekilde bağlanır.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Canlı Ayna: kamera görüntün yalnızca bu ekranda işlenir ve kıyafetler üzerine giydirilir; görüntü kaydedilmez, yalnızca telefondan istediğin fotoğraf telefonuna gönderilir.</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>PassbyRepoPath</key>
+	<string>__REPO__</string>
+	<key>PassbyNodePath</key>
+	<string>__NODE__</string>
+	<key>PassbyBuildDate</key>
+	<string>__BUILD__</string>
+</dict>
+</plist>

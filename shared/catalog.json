@@ -1,0 +1,2286 @@
+{
+  "version": 1,
+  "currency": "TRY",
+  "street": {
+    "name": {
+      "tr": "Bağdat Caddesi",
+      "en": "Bagdat Avenue"
+    },
+    "length": 480
+  },
+  "stores": [
+    {
+      "id": "kavak",
+      "name": "Kavak Denim",
+      "monogram": "K",
+      "accent": "#3F6CA8",
+      "category": {
+        "tr": "Denim & günlük",
+        "en": "Denim & casual"
+      },
+      "tagline": {
+        "tr": "Ölçüne göre kesilmiş denim.",
+        "en": "Denim cut to your measure."
+      },
+      "offer": {
+        "percent": 10,
+        "text": {
+          "tr": "Vitrine özel %10 indirim",
+          "en": "10% off, window exclusive"
+        }
+      },
+      "streetX": 40,
+      "side": "left"
+    },
+    {
+      "id": "mono",
+      "name": "Mono Studio",
+      "monogram": "M",
+      "accent": "#2B1B12",
+      "category": {
+        "tr": "Minimal temel parçalar",
+        "en": "Minimal essentials"
+      },
+      "tagline": {
+        "tr": "Az ama öz.",
+        "en": "Less, but better."
+      },
+      "offer": {
+        "percent": 15,
+        "text": {
+          "tr": "Seçili parçalarda %15",
+          "en": "15% off selected pieces"
+        }
+      },
+      "streetX": 95,
+      "side": "right"
+    },
+    {
+      "id": "lune",
+      "name": "Lune",
+      "monogram": "L",
+      "accent": "#C4552D",
+      "category": {
+        "tr": "Ayakkabı & çanta",
+        "en": "Shoes & bags"
+      },
+      "tagline": {
+        "tr": "Her adımına göre.",
+        "en": "Made for every step."
+      },
+      "offer": {
+        "percent": 20,
+        "text": {
+          "tr": "İkinci çiftte %20",
+          "en": "20% off your second pair"
+        }
+      },
+      "streetX": 150,
+      "side": "left"
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas Sport",
+      "monogram": "A",
+      "accent": "#2F7D5B",
+      "category": {
+        "tr": "Spor & outdoor",
+        "en": "Sport & outdoor"
+      },
+      "tagline": {
+        "tr": "Hareket et, biz yetişiriz.",
+        "en": "You move, we keep up."
+      },
+      "offer": {
+        "percent": 12,
+        "text": {
+          "tr": "Koşu serisinde %12",
+          "en": "12% off the running line"
+        }
+      },
+      "streetX": 210,
+      "side": "right"
+    },
+    {
+      "id": "nordlys",
+      "name": "Nordlys",
+      "monogram": "N",
+      "accent": "#3E6E73",
+      "category": {
+        "tr": "Dış giyim",
+        "en": "Outerwear"
+      },
+      "tagline": {
+        "tr": "Havaya değil, sana göre.",
+        "en": "Built for you, not the weather."
+      },
+      "offer": {
+        "percent": 18,
+        "text": {
+          "tr": "Montlarda %18",
+          "en": "18% off jackets"
+        }
+      },
+      "streetX": 270,
+      "side": "left"
+    },
+    {
+      "id": "koza",
+      "name": "Koza Atelier",
+      "monogram": "Z",
+      "accent": "#B5475F",
+      "category": {
+        "tr": "Kadın atölyesi",
+        "en": "Womenswear atelier"
+      },
+      "tagline": {
+        "tr": "Kozadan çıkan her parça tek.",
+        "en": "Every piece, one of a kind."
+      },
+      "offer": {
+        "percent": 10,
+        "text": {
+          "tr": "Yeni sezonda %10",
+          "en": "10% off the new season"
+        }
+      },
+      "streetX": 330,
+      "side": "right"
+    },
+    {
+      "id": "koton",
+      "name": "Koton",
+      "monogram": "KT",
+      "accent": "#1F1F1F",
+      "category": {
+        "tr": "Kadın · canlı ürün akışı",
+        "en": "Women · live product feed"
+      },
+      "tagline": {
+        "tr": "Kadın koleksiyonu, vitrinde üzerinde.",
+        "en": "The women’s collection, on you in the window."
+      },
+      "offer": {
+        "percent": 10,
+        "text": {
+          "tr": "Passby demo kuponu %10",
+          "en": "Passby demo coupon 10%"
+        }
+      },
+      "streetX": 395,
+      "side": "left"
+    },
+    {
+      "id": "kigili",
+      "name": "Kiğılı",
+      "monogram": "KG",
+      "accent": "#6B4A33",
+      "category": {
+        "tr": "Erkek · canlı ürün akışı",
+        "en": "Men · live product feed"
+      },
+      "tagline": {
+        "tr": "Erkek koleksiyonu, vitrinde üzerinde.",
+        "en": "The men’s collection, on you in the window."
+      },
+      "offer": {
+        "percent": 10,
+        "text": {
+          "tr": "Passby demo kuponu %10",
+          "en": "Passby demo coupon 10%"
+        }
+      },
+      "streetX": 450,
+      "side": "right"
+    }
+  ],
+  "styles": [
+    {
+      "id": "minimal",
+      "tr": "Minimal",
+      "en": "Minimal"
+    },
+    {
+      "id": "street",
+      "tr": "Sokak stili",
+      "en": "Streetwear"
+    },
+    {
+      "id": "classic",
+      "tr": "Klasik",
+      "en": "Classic"
+    },
+    {
+      "id": "smart",
+      "tr": "Smart casual",
+      "en": "Smart casual"
+    },
+    {
+      "id": "sport",
+      "tr": "Sportif",
+      "en": "Sporty"
+    },
+    {
+      "id": "outdoor",
+      "tr": "Outdoor",
+      "en": "Outdoor"
+    },
+    {
+      "id": "boho",
+      "tr": "Bohem",
+      "en": "Boho"
+    },
+    {
+      "id": "vintage",
+      "tr": "Vintage",
+      "en": "Vintage"
+    },
+    {
+      "id": "romantic",
+      "tr": "Romantik",
+      "en": "Romantic"
+    },
+    {
+      "id": "workwear",
+      "tr": "Workwear",
+      "en": "Workwear"
+    },
+    {
+      "id": "y2k",
+      "tr": "Y2K",
+      "en": "Y2K"
+    },
+    {
+      "id": "avantgarde",
+      "tr": "Avangart",
+      "en": "Avant-garde"
+    }
+  ],
+  "colors": [
+    {
+      "id": "black",
+      "hex": "#1F1B18",
+      "tr": "Siyah",
+      "en": "Black"
+    },
+    {
+      "id": "ecru",
+      "hex": "#F2EBDD",
+      "tr": "Ekru",
+      "en": "Ecru"
+    },
+    {
+      "id": "grey",
+      "hex": "#9C9791",
+      "tr": "Gri",
+      "en": "Grey"
+    },
+    {
+      "id": "sand",
+      "hex": "#D8C3A0",
+      "tr": "Kum",
+      "en": "Sand"
+    },
+    {
+      "id": "camel",
+      "hex": "#B9824E",
+      "tr": "Deve tüyü",
+      "en": "Camel"
+    },
+    {
+      "id": "terracotta",
+      "hex": "#C4552D",
+      "tr": "Kiremit",
+      "en": "Terracotta"
+    },
+    {
+      "id": "mustard",
+      "hex": "#D9A21B",
+      "tr": "Hardal",
+      "en": "Mustard"
+    },
+    {
+      "id": "olive",
+      "hex": "#6E7B3B",
+      "tr": "Zeytin",
+      "en": "Olive"
+    },
+    {
+      "id": "forest",
+      "hex": "#2F5D46",
+      "tr": "Orman yeşili",
+      "en": "Forest"
+    },
+    {
+      "id": "sky",
+      "hex": "#93C4E6",
+      "tr": "Gök mavisi",
+      "en": "Sky blue"
+    },
+    {
+      "id": "denim",
+      "hex": "#4A6FA5",
+      "tr": "Denim",
+      "en": "Denim"
+    },
+    {
+      "id": "navy",
+      "hex": "#253A66",
+      "tr": "Lacivert",
+      "en": "Navy"
+    },
+    {
+      "id": "burgundy",
+      "hex": "#7A2436",
+      "tr": "Bordo",
+      "en": "Burgundy"
+    },
+    {
+      "id": "blush",
+      "hex": "#F1B7AE",
+      "tr": "Pudra",
+      "en": "Blush"
+    },
+    {
+      "id": "lilac",
+      "hex": "#B8A5D8",
+      "tr": "Lila",
+      "en": "Lilac"
+    },
+    {
+      "id": "rose",
+      "hex": "#D96B82",
+      "tr": "Gül kurusu",
+      "en": "Dusty rose"
+    }
+  ],
+  "categories": [
+    {
+      "id": "tops",
+      "tr": "Üst giyim",
+      "en": "Tops"
+    },
+    {
+      "id": "bottoms",
+      "tr": "Alt giyim",
+      "en": "Bottoms"
+    },
+    {
+      "id": "outerwear",
+      "tr": "Dış giyim",
+      "en": "Outerwear"
+    },
+    {
+      "id": "dresses",
+      "tr": "Elbise",
+      "en": "Dresses"
+    },
+    {
+      "id": "shoes",
+      "tr": "Ayakkabı",
+      "en": "Shoes"
+    },
+    {
+      "id": "bags",
+      "tr": "Çanta & aksesuar",
+      "en": "Bags & accessories"
+    },
+    {
+      "id": "sport",
+      "tr": "Spor giyim",
+      "en": "Activewear"
+    }
+  ],
+  "sizes": {
+    "top": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "bottom": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "shoe": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ]
+  },
+  "garments": {
+    "tshirt": {
+      "slot": "top",
+      "path": "M 32 14 L 42 10 Q 50 17 58 10 L 68 14 L 88 29 L 80 43 L 70 37 L 70 88 Q 50 92 30 88 L 30 37 L 20 43 L 12 29 Z",
+      "detail": "M 40 11 Q 50 22 60 11"
+    },
+    "shirt": {
+      "slot": "top",
+      "path": "M 36 12 L 44 8 L 50 17 L 56 8 L 64 12 L 84 26 L 92 74 L 82 76 L 72 40 L 72 90 L 28 90 L 28 40 L 18 76 L 8 74 L 16 26 Z",
+      "detail": "M 44 8 L 41 19 L 50 17 L 59 19 L 56 8 M 50 17 L 50 90"
+    },
+    "jacket": {
+      "slot": "top",
+      "path": "M 34 10 L 44 8 L 50 30 L 56 8 L 66 10 L 86 24 L 92 78 L 80 80 L 74 42 L 74 92 L 26 92 L 26 42 L 20 80 L 8 78 L 14 24 Z",
+      "detail": "M 44 8 L 40 28 L 50 50 L 60 28 L 56 8 M 50 50 L 50 92 M 32 66 L 42 66 M 58 66 L 68 66"
+    },
+    "coat": {
+      "slot": "long",
+      "path": "M 34 7 L 44 5 L 50 26 L 56 5 L 66 7 L 84 21 L 90 72 L 80 74 L 74 40 L 78 96 L 22 96 L 26 40 L 20 74 L 10 72 L 16 21 Z",
+      "detail": "M 44 5 L 39 24 L 50 44 L 61 24 L 56 5 M 50 44 L 50 96 M 28 62 L 42 62 M 58 62 L 72 62"
+    },
+    "hoodie": {
+      "slot": "top",
+      "path": "M 34 16 Q 36 4 50 4 Q 64 4 66 16 L 86 28 L 92 76 L 80 78 L 74 44 L 74 90 L 26 90 L 26 44 L 20 78 L 8 76 L 14 28 Z",
+      "detail": "M 40 16 Q 50 30 60 16 M 46 24 L 45 36 M 54 24 L 55 36 M 36 64 L 64 64 L 60 80 L 40 80 Z"
+    },
+    "knit": {
+      "slot": "top",
+      "path": "M 36 12 Q 50 20 64 12 L 84 24 L 92 78 L 80 80 L 74 40 L 74 90 L 26 90 L 26 40 L 20 80 L 8 78 L 16 24 Z",
+      "detail": "M 38 13 Q 50 24 62 13 M 28 84 L 72 84 M 12 72 L 21 73 M 88 72 L 79 73"
+    },
+    "jeans": {
+      "slot": "bottom",
+      "path": "M 26 6 L 74 6 L 78 94 L 58 94 L 50 34 L 42 94 L 22 94 Z",
+      "detail": "M 26 13 L 74 13 M 50 13 L 50 30 M 32 13 Q 34 24 42 24 M 68 13 Q 66 24 58 24"
+    },
+    "trousers": {
+      "slot": "bottom",
+      "path": "M 28 6 L 72 6 L 76 94 L 57 94 L 50 30 L 43 94 L 24 94 Z",
+      "detail": "M 28 13 L 72 13 M 36 16 L 33 94 M 64 16 L 67 94"
+    },
+    "shorts": {
+      "slot": "shorts",
+      "path": "M 22 18 L 78 18 L 86 76 L 57 78 L 50 46 L 43 78 L 14 76 Z",
+      "detail": "M 22 26 L 78 26 M 50 26 L 50 40"
+    },
+    "skirt": {
+      "slot": "skirt",
+      "path": "M 32 12 L 68 12 L 86 86 Q 50 94 14 86 Z",
+      "detail": "M 32 20 L 68 20 M 43 20 L 36 89 M 57 20 L 64 89"
+    },
+    "dress": {
+      "slot": "full",
+      "path": "M 38 6 L 44 6 Q 50 14 56 6 L 62 6 L 64 30 Q 60 38 62 44 L 84 92 Q 50 98 16 92 L 38 44 Q 40 38 36 30 Z",
+      "detail": "M 38 44 Q 50 49 62 44"
+    },
+    "sneaker": {
+      "slot": "feet",
+      "path": "M 8 62 Q 10 46 22 42 L 38 38 Q 46 36 50 46 Q 58 56 74 58 L 88 62 Q 94 64 94 70 L 94 76 Q 94 80 88 80 L 12 80 Q 6 80 6 74 Z",
+      "detail": "M 6 72 L 94 72 M 30 42 L 36 52 M 38 40 L 44 50"
+    },
+    "loafer": {
+      "slot": "feet",
+      "path": "M 8 68 Q 10 56 24 54 L 44 52 Q 60 52 72 60 L 88 64 Q 94 66 94 72 L 94 76 Q 94 80 88 80 L 12 80 Q 6 80 6 76 Z",
+      "detail": "M 6 75 L 94 75 M 44 53 Q 54 62 66 58"
+    },
+    "boot": {
+      "slot": "feet",
+      "path": "M 26 8 L 52 8 L 54 56 Q 56 62 64 64 L 84 68 Q 94 70 94 80 L 94 86 Q 94 90 88 90 L 26 90 Q 22 90 22 86 Z",
+      "detail": "M 22 83 L 94 83 M 26 18 L 52 18"
+    },
+    "bag": {
+      "slot": "hand",
+      "path": "M 18 38 L 82 38 L 88 92 L 12 92 Z",
+      "detail": "M 34 38 Q 34 14 50 14 Q 66 14 66 38"
+    }
+  },
+  "mannequin": {
+    "box": [
+      100,
+      240
+    ],
+    "head": [
+      50,
+      20,
+      13
+    ],
+    "body": "M 44 33 L 56 33 L 57 42 Q 72 44 78 50 L 86 104 Q 86 112 80 112 L 76 110 L 70 62 L 69 118 L 66 228 L 55 228 L 51 130 L 49 130 L 45 228 L 34 228 L 31 118 L 30 62 L 24 110 L 20 112 Q 14 112 14 104 L 22 50 Q 28 44 43 42 Z",
+    "slots": {
+      "top": [
+        12,
+        38,
+        76,
+        88
+      ],
+      "long": [
+        12,
+        38,
+        76,
+        124
+      ],
+      "bottom": [
+        26,
+        112,
+        48,
+        118
+      ],
+      "shorts": [
+        26,
+        112,
+        48,
+        54
+      ],
+      "skirt": [
+        22,
+        112,
+        56,
+        72
+      ],
+      "full": [
+        16,
+        36,
+        68,
+        150
+      ],
+      "feet": [
+        26,
+        212,
+        48,
+        26
+      ],
+      "hand": [
+        70,
+        98,
+        30,
+        36
+      ]
+    }
+  },
+  "looks": [
+    {
+      "id": "kavak-01",
+      "store": "kavak",
+      "garment": "jeans",
+      "colors": [
+        "denim",
+        "navy"
+      ],
+      "styles": [
+        "minimal",
+        "classic",
+        "workwear"
+      ],
+      "category": "bottoms",
+      "fit": "unisex",
+      "price": 1899,
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "name": {
+        "tr": "Düz kesim ham denim",
+        "en": "Straight-leg raw denim"
+      }
+    },
+    {
+      "id": "kavak-02",
+      "store": "kavak",
+      "garment": "jacket",
+      "colors": [
+        "denim",
+        "ecru"
+      ],
+      "styles": [
+        "workwear",
+        "street",
+        "vintage"
+      ],
+      "category": "outerwear",
+      "fit": "unisex",
+      "price": 2499,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "name": {
+        "tr": "Denim işçi ceketi",
+        "en": "Denim chore jacket"
+      }
+    },
+    {
+      "id": "kavak-03",
+      "store": "kavak",
+      "garment": "jeans",
+      "colors": [
+        "sky",
+        "ecru"
+      ],
+      "styles": [
+        "street",
+        "y2k",
+        "boho"
+      ],
+      "category": "bottoms",
+      "fit": "women",
+      "price": 1799,
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ],
+      "name": {
+        "tr": "Bol paça jean",
+        "en": "Wide-leg jeans"
+      }
+    },
+    {
+      "id": "kavak-04",
+      "store": "kavak",
+      "garment": "tshirt",
+      "colors": [
+        "ecru",
+        "sand"
+      ],
+      "styles": [
+        "minimal",
+        "street"
+      ],
+      "category": "tops",
+      "fit": "unisex",
+      "price": 599,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Ekru oversize tişört",
+        "en": "Ecru oversized tee"
+      }
+    },
+    {
+      "id": "mono-01",
+      "store": "mono",
+      "garment": "shirt",
+      "colors": [
+        "ecru",
+        "sand"
+      ],
+      "styles": [
+        "minimal",
+        "smart"
+      ],
+      "category": "tops",
+      "fit": "unisex",
+      "price": 1299,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "name": {
+        "tr": "Keten oversize gömlek",
+        "en": "Oversized linen shirt"
+      }
+    },
+    {
+      "id": "mono-02",
+      "store": "mono",
+      "garment": "coat",
+      "colors": [
+        "camel",
+        "black"
+      ],
+      "styles": [
+        "minimal",
+        "classic",
+        "smart"
+      ],
+      "category": "outerwear",
+      "fit": "unisex",
+      "price": 5499,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "name": {
+        "tr": "Yün karışımlı palto",
+        "en": "Wool-blend coat"
+      }
+    },
+    {
+      "id": "mono-03",
+      "store": "mono",
+      "garment": "knit",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "styles": [
+        "minimal",
+        "classic"
+      ],
+      "category": "tops",
+      "fit": "unisex",
+      "price": 1499,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "name": {
+        "tr": "İnce triko kazak",
+        "en": "Fine-knit sweater"
+      }
+    },
+    {
+      "id": "mono-04",
+      "store": "mono",
+      "garment": "trousers",
+      "colors": [
+        "black",
+        "grey"
+      ],
+      "styles": [
+        "minimal",
+        "smart",
+        "classic"
+      ],
+      "category": "bottoms",
+      "fit": "unisex",
+      "price": 1699,
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "name": {
+        "tr": "Pileli kumaş pantolon",
+        "en": "Pleated trousers"
+      }
+    },
+    {
+      "id": "lune-01",
+      "store": "lune",
+      "garment": "loafer",
+      "colors": [
+        "camel",
+        "black"
+      ],
+      "styles": [
+        "classic",
+        "smart",
+        "vintage"
+      ],
+      "category": "shoes",
+      "fit": "unisex",
+      "price": 2899,
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "name": {
+        "tr": "Süet loafer",
+        "en": "Suede loafer"
+      }
+    },
+    {
+      "id": "lune-02",
+      "store": "lune",
+      "garment": "sneaker",
+      "colors": [
+        "ecru",
+        "grey"
+      ],
+      "styles": [
+        "minimal",
+        "street",
+        "sport"
+      ],
+      "category": "shoes",
+      "fit": "unisex",
+      "price": 2399,
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "name": {
+        "tr": "Beyaz deri sneaker",
+        "en": "White leather sneaker"
+      }
+    },
+    {
+      "id": "lune-03",
+      "store": "lune",
+      "garment": "boot",
+      "colors": [
+        "black",
+        "camel"
+      ],
+      "styles": [
+        "classic",
+        "street",
+        "workwear"
+      ],
+      "category": "shoes",
+      "fit": "unisex",
+      "price": 3299,
+      "sizes": [
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "name": {
+        "tr": "Chelsea bot",
+        "en": "Chelsea boot"
+      }
+    },
+    {
+      "id": "lune-04",
+      "store": "lune",
+      "garment": "bag",
+      "colors": [
+        "terracotta",
+        "camel"
+      ],
+      "styles": [
+        "boho",
+        "classic",
+        "minimal"
+      ],
+      "category": "bags",
+      "fit": "women",
+      "price": 2199,
+      "sizes": [],
+      "name": {
+        "tr": "Deri tote çanta",
+        "en": "Leather tote"
+      }
+    },
+    {
+      "id": "atlas-01",
+      "store": "atlas",
+      "garment": "tshirt",
+      "colors": [
+        "sky",
+        "navy"
+      ],
+      "styles": [
+        "sport"
+      ],
+      "category": "sport",
+      "fit": "unisex",
+      "price": 699,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Nefes alan koşu tişörtü",
+        "en": "Breathable running tee"
+      }
+    },
+    {
+      "id": "atlas-02",
+      "store": "atlas",
+      "garment": "hoodie",
+      "colors": [
+        "olive",
+        "black"
+      ],
+      "styles": [
+        "sport",
+        "street",
+        "outdoor"
+      ],
+      "category": "sport",
+      "fit": "unisex",
+      "price": 1599,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Teknik kapüşonlu",
+        "en": "Tech hoodie"
+      }
+    },
+    {
+      "id": "atlas-03",
+      "store": "atlas",
+      "garment": "shorts",
+      "colors": [
+        "black",
+        "terracotta"
+      ],
+      "styles": [
+        "sport"
+      ],
+      "category": "sport",
+      "fit": "unisex",
+      "price": 549,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "name": {
+        "tr": "Koşu şortu",
+        "en": "Running shorts"
+      }
+    },
+    {
+      "id": "atlas-04",
+      "store": "atlas",
+      "garment": "sneaker",
+      "colors": [
+        "terracotta",
+        "ecru"
+      ],
+      "styles": [
+        "sport",
+        "street"
+      ],
+      "category": "shoes",
+      "fit": "unisex",
+      "price": 2699,
+      "sizes": [
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46"
+      ],
+      "name": {
+        "tr": "Hafif koşu ayakkabısı",
+        "en": "Lightweight runner"
+      }
+    },
+    {
+      "id": "nordlys-01",
+      "store": "nordlys",
+      "garment": "coat",
+      "colors": [
+        "forest",
+        "black"
+      ],
+      "styles": [
+        "outdoor",
+        "street"
+      ],
+      "category": "outerwear",
+      "fit": "unisex",
+      "price": 4999,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "name": {
+        "tr": "Su geçirmez parka",
+        "en": "Waterproof parka"
+      }
+    },
+    {
+      "id": "nordlys-02",
+      "store": "nordlys",
+      "garment": "jacket",
+      "colors": [
+        "olive",
+        "sand"
+      ],
+      "styles": [
+        "outdoor",
+        "classic"
+      ],
+      "category": "outerwear",
+      "fit": "unisex",
+      "price": 3499,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Kapitone ceket",
+        "en": "Quilted jacket"
+      }
+    },
+    {
+      "id": "nordlys-03",
+      "store": "nordlys",
+      "garment": "knit",
+      "colors": [
+        "ecru",
+        "camel"
+      ],
+      "styles": [
+        "outdoor",
+        "classic",
+        "vintage"
+      ],
+      "category": "tops",
+      "fit": "unisex",
+      "price": 1899,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "name": {
+        "tr": "Balıkçı yaka triko",
+        "en": "Fisherman knit"
+      }
+    },
+    {
+      "id": "nordlys-04",
+      "store": "nordlys",
+      "garment": "boot",
+      "colors": [
+        "camel",
+        "olive"
+      ],
+      "styles": [
+        "outdoor",
+        "workwear"
+      ],
+      "category": "shoes",
+      "fit": "unisex",
+      "price": 3799,
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "name": {
+        "tr": "Yürüyüş botu",
+        "en": "Hiking boot"
+      }
+    },
+    {
+      "id": "koza-01",
+      "store": "koza",
+      "garment": "dress",
+      "colors": [
+        "burgundy",
+        "blush"
+      ],
+      "styles": [
+        "romantic",
+        "classic",
+        "smart"
+      ],
+      "category": "dresses",
+      "fit": "women",
+      "price": 2799,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "name": {
+        "tr": "Saten midi elbise",
+        "en": "Satin midi dress"
+      }
+    },
+    {
+      "id": "koza-02",
+      "store": "koza",
+      "garment": "dress",
+      "colors": [
+        "blush",
+        "forest"
+      ],
+      "styles": [
+        "boho",
+        "romantic"
+      ],
+      "category": "dresses",
+      "fit": "women",
+      "price": 2299,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "name": {
+        "tr": "Kruvaze çiçekli elbise",
+        "en": "Floral wrap dress"
+      }
+    },
+    {
+      "id": "koza-03",
+      "store": "koza",
+      "garment": "skirt",
+      "colors": [
+        "lilac",
+        "ecru"
+      ],
+      "styles": [
+        "romantic",
+        "minimal"
+      ],
+      "category": "bottoms",
+      "fit": "women",
+      "price": 1599,
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ],
+      "name": {
+        "tr": "Pileli midi etek",
+        "en": "Pleated midi skirt"
+      }
+    },
+    {
+      "id": "koza-04",
+      "store": "koza",
+      "garment": "jacket",
+      "colors": [
+        "black",
+        "ecru"
+      ],
+      "styles": [
+        "smart",
+        "classic",
+        "avantgarde"
+      ],
+      "category": "outerwear",
+      "fit": "women",
+      "price": 3899,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "name": {
+        "tr": "Kruvaze blazer",
+        "en": "Double-breasted blazer"
+      }
+    },
+    {
+      "id": "koton-1563027",
+      "store": "koton",
+      "garment": null,
+      "image": "https://ktnimg2.mncdn.com/products/2026/08/12/3253426/1a44c2a0-d2be-485c-8c44-a7e1a2ddee07.jpg",
+      "images": [
+        "https://ktnimg2.mncdn.com/products/2026/08/12/3253426/1a44c2a0-d2be-485c-8c44-a7e1a2ddee07.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/12/3253426/3459b05c-8c87-4189-93f8-d66f5eddb723.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/12/3253426/2c6e8d16-f065-4fdb-bc02-c84de2adc173.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/12/3253426/35bf4a13-dfb5-4cdd-9f35-d0b6de15dae9.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/06/11/3253773/89019606-303e-4138-bf3e-5314894b192f.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/06/11/3253773/68afc5ff-c7cc-4900-8be3-1faa557e463c.jpg"
+      ],
+      "url": "https://www.koton.com/krep-kumas-metal-aksesuarli-drapeli-kolsuz-bisiklet-yaka-uzun-elbise-kahve-4156681/",
+      "slot": "dress",
+      "sleeve": "none",
+      "length": "maxi",
+      "colors": [
+        "camel",
+        "black"
+      ],
+      "styles": [
+        "romantic",
+        "minimal"
+      ],
+      "category": "dresses",
+      "fit": "women",
+      "price": 999.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Krep Kumaş Metal Aksesuarlı Drapeli Kolsuz Bisiklet Yaka Uzun Elbise",
+        "en": "Krep Kumaş Metal Aksesuarlı Drapeli Kolsuz Bisiklet Yaka Uzun Elbise"
+      }
+    },
+    {
+      "id": "koton-1580773",
+      "store": "koton",
+      "garment": null,
+      "image": "https://ktnimg2.mncdn.com/products/2026/08/12/3262313/e81b2d7b-3d81-4388-b00d-c00289d2b27c.jpg",
+      "images": [
+        "https://ktnimg2.mncdn.com/products/2026/08/12/3262313/e81b2d7b-3d81-4388-b00d-c00289d2b27c.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/12/3276309/229e39c8-a3fc-4333-b5da-d8c01deb97b9.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/12/3276309/c1f747f2-a0cb-4c3e-9601-698a9b14801c.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/12/3262313/1655735e-ed47-4851-8d05-b91113ce4c6a.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/12/3276309/46e1befe-af2f-471c-a004-b97de38d9fa7.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/12/3262313/ebb6b955-f94a-440b-9d68-95ff965e2565.jpg"
+      ],
+      "url": "https://www.koton.com/metal-aksesuarli-dokumlu-dik-yaka-uzun-kollu-dokulu-saten-bluz-lacivert-4158729-3/",
+      "slot": "blouse",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "navy",
+        "black"
+      ],
+      "styles": [
+        "romantic",
+        "smart"
+      ],
+      "category": "tops",
+      "fit": "women",
+      "price": 1499.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Metal Aksesuarlı Dökümlü Dik Yaka Uzun Kollu Dokulu Saten Bluz",
+        "en": "Metal Aksesuarlı Dökümlü Dik Yaka Uzun Kollu Dokulu Saten Bluz"
+      }
+    },
+    {
+      "id": "koton-1568204",
+      "store": "koton",
+      "garment": null,
+      "image": "https://ktnimg2.mncdn.com/products/2026/08/10/3259230/8e2a064c-78ee-4418-869e-0fe7703b63e7.jpg",
+      "images": [
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3259230/8e2a064c-78ee-4418-869e-0fe7703b63e7.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3259230/ebb74963-f1f7-4699-93e9-f73bda759e69.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3259230/f6b78491-7a66-4d5e-8528-e4419013331c.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3259230/117426d5-e44d-47c7-b9f4-4c7637670db7.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3259230/99d4cd5a-baab-42e0-8318-58dd58c60b5a.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3259230/eded5a30-80b2-4b79-bf0f-88ab2b54ce4e.jpg"
+      ],
+      "url": "https://www.koton.com/cepli-dugmeli-uzun-kollu-kruvaze-ekose-blazer-ceket-ekru-ekoseli-4174221-2/",
+      "slot": "jacket",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "ecru",
+        "grey"
+      ],
+      "styles": [
+        "smart",
+        "classic"
+      ],
+      "category": "outerwear",
+      "fit": "women",
+      "price": 2499.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Cepli Düğmeli Uzun Kollu Kruvaze Ekose Blazer Ceket",
+        "en": "Cepli Düğmeli Uzun Kollu Kruvaze Ekose Blazer Ceket"
+      }
+    },
+    {
+      "id": "koton-1612368",
+      "store": "koton",
+      "garment": null,
+      "image": "https://ktnimg2.mncdn.com/products/2026/09/10/3306339/da5361be-f7b6-42a8-ade3-c67ecc8da0f6.jpg",
+      "images": [
+        "https://ktnimg2.mncdn.com/products/2026/09/10/3306339/da5361be-f7b6-42a8-ade3-c67ecc8da0f6.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/09/10/3306287/acd415fc-9e56-477b-a100-7a155ad6db59.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/09/10/3306339/f6415a78-d548-4411-80e8-4b0140bbd624.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/09/10/3306342/a68404be-ef0e-432d-9127-ed84ed834fce.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/09/06/3306287/84dafe96-7655-4e90-96e7-1cf037d57a3d.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/09/06/3306287/40f9df87-0bc1-46e3-a922-4513b2dde03c.jpg"
+      ],
+      "url": "https://www.koton.com/kemerli-cepli-rahat-kesim-pamuklu-volanli-midi-denim-etek-dark-indigo-4203351/",
+      "slot": "skirt",
+      "sleeve": "long",
+      "length": "midi",
+      "colors": [
+        "navy",
+        "denim"
+      ],
+      "styles": [
+        "romantic",
+        "boho"
+      ],
+      "category": "bottoms",
+      "fit": "women",
+      "price": 2099.99,
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "name": {
+        "tr": "Kemerli Cepli Rahat Kesim Pamuklu Volanlı Midi Denim Etek",
+        "en": "Kemerli Cepli Rahat Kesim Pamuklu Volanlı Midi Denim Etek"
+      }
+    },
+    {
+      "id": "koton-1605769",
+      "store": "koton",
+      "garment": null,
+      "image": "https://ktnimg2.mncdn.com/products/2026/08/28/3299433/81ee2788-3e87-439d-9cd1-10bb090552d7.jpg",
+      "images": [
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3299433/81ee2788-3e87-439d-9cd1-10bb090552d7.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3299433/82180791-4273-4726-8f53-2e8ac99fac78.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3299555/f0a68b3e-1840-4faa-b1c8-a4c4febb7cdc.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3299730/c9c7a27a-e8ad-439c-92e0-239efab1e8ed.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3299730/31eb59c6-619a-46d0-a94e-8de94a26a7eb.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3299730/c054dff1-072a-47fa-9389-4bfece8b170b.jpg"
+      ],
+      "url": "https://www.koton.com/cepli-yuksek-bel-kisa-duz-paca-cigarette-pantolon-siyah-4158779/",
+      "slot": "trousers",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "black",
+        "grey"
+      ],
+      "styles": [
+        "smart",
+        "workwear"
+      ],
+      "category": "bottoms",
+      "fit": "women",
+      "price": 1199.99,
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "name": {
+        "tr": "Cepli Yüksek Bel Kısa Düz Paça Cigarette Pantolon",
+        "en": "Cepli Yüksek Bel Kısa Düz Paça Cigarette Pantolon"
+      }
+    },
+    {
+      "id": "koton-1617141",
+      "store": "koton",
+      "garment": null,
+      "image": "https://ktnimg2.mncdn.com/products/2025/10/11/3129247/9c0a8587-745c-419e-930a-30a50895468f.jpg",
+      "images": [
+        "https://ktnimg2.mncdn.com/products/2025/10/11/3129247/9c0a8587-745c-419e-930a-30a50895468f.jpg",
+        "https://ktnimg2.mncdn.com/products/2025/10/11/3129247/64ccbd5e-4309-4c5f-a9ef-717f418f0d52.jpg",
+        "https://ktnimg2.mncdn.com/products/2025/10/11/3129247/79bfe1ff-2b4c-4918-be6d-14c68c34c3f9.jpg",
+        "https://ktnimg2.mncdn.com/products/2025/10/11/3129247/59d4800f-3bb5-4e2a-ade4-edb99220a28c.jpg",
+        "https://ktnimg2.mncdn.com/products/2025/10/11/3129247/2f9949f2-ec9d-4303-8de2-008a32758777.jpg",
+        "https://ktnimg2.mncdn.com/products/2025/10/11/3129247/0baae975-19b9-467d-8d2f-391275705450.jpg"
+      ],
+      "url": "https://www.koton.com/pamuklu-dar-kesim-yuksek-bel-cepli-dugmeli-ispanyol-paca-pantolon-flare-jeans-siyah-4157992-1/",
+      "slot": "denim",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "black",
+        "grey"
+      ],
+      "styles": [
+        "street",
+        "minimal"
+      ],
+      "category": "bottoms",
+      "fit": "women",
+      "price": 1499.99,
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "name": {
+        "tr": "Pamuklu Dar Kesim Yüksek Bel Cepli Düğmeli İspanyol Paça Pantolon - Flare Jeans",
+        "en": "Pamuklu Dar Kesim Yüksek Bel Cepli Düğmeli İspanyol Paça Pantolon - Flare Jeans"
+      }
+    },
+    {
+      "id": "koton-1560109",
+      "store": "koton",
+      "garment": null,
+      "image": "https://ktnimg2.mncdn.com/products/2026/06/01/3242067/ee5a82e3-be08-4919-871c-1beffcba1f4a.jpg",
+      "images": [
+        "https://ktnimg2.mncdn.com/products/2026/06/01/3242067/ee5a82e3-be08-4919-871c-1beffcba1f4a.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/06/01/3242074/acbc8eaf-a88a-4496-add8-36da4283bffe.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/06/01/3242190/ae7ab369-f8f7-4585-a1c0-9e6f79fd621b.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/05/14/3242064/9f79fe64-2f9d-4e16-8f7d-fcd7b1b758bc.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/05/14/3242064/e41451c4-6f53-46b6-953d-c96379d976aa.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/05/14/3242064/24cd8b73-213f-4cda-b99d-348e505697fc.jpg"
+      ],
+      "url": "https://www.koton.com/uzun-kollu-bisiklet-yaka-dugmeli-triko-baklava-desenli-hirka-mavi-desenli-4146976-1/",
+      "slot": "layer",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "sky",
+        "black"
+      ],
+      "styles": [
+        "minimal",
+        "classic"
+      ],
+      "category": "tops",
+      "fit": "women",
+      "price": 1499.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Uzun Kollu Bisiklet Yaka Düğmeli Triko Baklava Desenli Hırka",
+        "en": "Uzun Kollu Bisiklet Yaka Düğmeli Triko Baklava Desenli Hırka"
+      }
+    },
+    {
+      "id": "koton-1580140",
+      "store": "koton",
+      "garment": null,
+      "image": "https://ktnimg2.mncdn.com/products/2026/08/10/3273056/47d0c48d-f065-4b7d-b9b0-c2155bb085ed.jpg",
+      "images": [
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3273056/47d0c48d-f065-4b7d-b9b0-c2155bb085ed.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3273056/d29778e4-8318-451e-817c-b6f42e296c16.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3273056/82100deb-e7e1-4d13-b28a-c99590edd38d.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3273056/a4a91d81-6916-4f11-b817-7e379a70651c.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3273056/612361cf-687e-403f-bb8d-b8ece4381e7c.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3273056/c9d556bb-0846-47d8-8ce7-c5ab985e2e24.jpg"
+      ],
+      "url": "https://www.koton.com/dugmeli-uzun-kollu-klasik-yaka-poplin-gomlek-acik-indigo-4205068/",
+      "slot": "shirt",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "sky",
+        "black"
+      ],
+      "styles": [
+        "classic",
+        "smart"
+      ],
+      "category": "tops",
+      "fit": "women",
+      "price": 999.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Düğmeli Uzun Kollu Klasik Yaka Poplin Gömlek",
+        "en": "Düğmeli Uzun Kollu Klasik Yaka Poplin Gömlek"
+      }
+    },
+    {
+      "id": "koton-1596893",
+      "store": "koton",
+      "garment": null,
+      "image": "https://ktnimg2.mncdn.com/products/2026/08/10/3291730/83aae5d9-3de7-4d41-9713-f28b5b4a0c73.jpg",
+      "images": [
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3291730/83aae5d9-3de7-4d41-9713-f28b5b4a0c73.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3291524/fdaeb961-b02e-4b13-87cc-8dff0e2bc0b9.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3291337/8051b918-6d90-426e-b39b-c4833b2d16ff.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3291337/d3be9926-dddd-411e-9c0d-2e309b766ef7.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3291730/7e83646b-a7e5-4971-a838-5d70f2a394ed.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/10/3291503/125ea396-e2b7-4669-b24a-1740403d16fd.jpg"
+      ],
+      "url": "https://www.koton.com/kolsuz-balik-form-slim-fit-cizgili-asimetrik-degaje-yaka-kemerli-midi-elbise-kahve-cizgili-4184605-1/",
+      "slot": "dress",
+      "sleeve": "none",
+      "length": "midi",
+      "colors": [
+        "camel",
+        "black"
+      ],
+      "styles": [
+        "romantic",
+        "minimal"
+      ],
+      "category": "dresses",
+      "fit": "women",
+      "price": 1899.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Kolsuz Balık Form Slim Fit Çizgili Asimetrik Degaje Yaka Kemerli Midi Elbise",
+        "en": "Kolsuz Balık Form Slim Fit Çizgili Asimetrik Degaje Yaka Kemerli Midi Elbise"
+      }
+    },
+    {
+      "id": "koton-1602514",
+      "store": "koton",
+      "garment": null,
+      "image": "https://ktnimg2.mncdn.com/products/2026/08/28/3296616/991fba81-783a-498c-85c9-02d5a5d508b4.jpg",
+      "images": [
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3296616/991fba81-783a-498c-85c9-02d5a5d508b4.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3296616/9cae1a6c-c1d6-4cfb-af9a-15822bea6701.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3296616/15f3034a-836f-4a26-94bc-da25224116e2.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3296461/069f77f9-4c05-4fdf-90a3-f3b0f20eab10.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3296750/f5870330-9482-4c05-a934-f88d2a5101aa.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3296750/bb9bc62d-dc5f-4bd3-acd3-0a80f6ecb75a.jpg"
+      ],
+      "url": "https://www.koton.com/regular-fit-dugmeli-dik-yaka-kisa-kollu-bluz-lacivert-4198860/",
+      "slot": "blouse",
+      "sleeve": "short",
+      "length": null,
+      "colors": [
+        "navy",
+        "black"
+      ],
+      "styles": [
+        "romantic",
+        "smart"
+      ],
+      "category": "tops",
+      "fit": "women",
+      "price": 999.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Regular Fit Düğmeli Dik Yaka Kısa Kollu Bluz",
+        "en": "Regular Fit Düğmeli Dik Yaka Kısa Kollu Bluz"
+      }
+    },
+    {
+      "id": "koton-1602434",
+      "store": "koton",
+      "garment": null,
+      "image": "https://ktnimg2.mncdn.com/products/2026/08/28/3296325/127ce682-d454-4bef-b3ab-5976045b22d5.jpg",
+      "images": [
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3296325/127ce682-d454-4bef-b3ab-5976045b22d5.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3296335/f5d1f52d-779a-4c97-a734-3c0a823dfe11.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3296320/5f8025d9-cbc9-4da1-94b6-dd601c2f1f22.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3296335/11f8224b-2f3c-48c1-aa0f-55f87de9de60.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3296335/9620cbf1-7b0d-432b-9147-2fce2d96eae4.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/08/28/3296335/33784362-17d6-40ad-a310-d0c279394dda.jpg"
+      ],
+      "url": "https://www.koton.com/krep-kumas-sal-yaka-3-4-kollu-blazer-ceket-vizon-4177196/",
+      "slot": "jacket",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "camel",
+        "black"
+      ],
+      "styles": [
+        "smart",
+        "classic"
+      ],
+      "category": "outerwear",
+      "fit": "women",
+      "price": 1999.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Krep Kumaş Şal Yaka 3/4 Kollu Blazer Ceket",
+        "en": "Krep Kumaş Şal Yaka 3/4 Kollu Blazer Ceket"
+      }
+    },
+    {
+      "id": "koton-1558575",
+      "store": "koton",
+      "garment": null,
+      "image": "https://ktnimg2.mncdn.com/products/2026/05/14/3238677/d696d557-a1c1-43b9-ab7e-7bdf67032ea1.jpg",
+      "images": [
+        "https://ktnimg2.mncdn.com/products/2026/05/14/3238677/d696d557-a1c1-43b9-ab7e-7bdf67032ea1.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/05/14/3238919/70ba6cc8-251e-4323-b1a5-909bcab1ddbe.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/05/14/3238677/95792234-8919-48a6-a4b1-62cb02f6a1f3.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/05/14/3238919/51eaf5f5-b65b-4705-bd0d-3d7d13e71e4e.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/05/14/3238919/b50028f2-ad0f-4714-8956-518c6652cfc0.jpg",
+        "https://ktnimg2.mncdn.com/products/2026/05/14/3238919/24b74034-d7eb-4e23-bc62-bdca12f0ff38.jpg"
+      ],
+      "url": "https://www.koton.com/a-kesim-kemerli-midi-boy-etek-siyah-4165787/",
+      "slot": "skirt",
+      "sleeve": "long",
+      "length": "midi",
+      "colors": [
+        "black",
+        "grey"
+      ],
+      "styles": [
+        "romantic",
+        "boho"
+      ],
+      "category": "bottoms",
+      "fit": "women",
+      "price": 1299.99,
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "name": {
+        "tr": "A Kesim Kemerli Midi Boy Etek",
+        "en": "A Kesim Kemerli Midi Boy Etek"
+      }
+    },
+    {
+      "id": "kigili-8008347025486",
+      "store": "kigili",
+      "garment": null,
+      "image": "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000111510_1_5a75c9ef-513f-4a4b-9870-27dae0ae6f5e.jpg?width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000111510_1_5a75c9ef-513f-4a4b-9870-27dae0ae6f5e.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000111510_2_5dfe6627-a1b0-49b0-ae04-07d03326e3bf.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000111510_3_9ebbe833-2871-45e5-845c-6062064e0756.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000111510_4_2e6a398c-5ea0-4452-9da5-4d4bd1e31ac2.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000111510_5_aaf6e029-cc85-4aab-896d-59983dac8161.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000111510_6_8157b2fe-3885-4cc3-9438-12552348e3b5.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000111510_7_705dfd89-6602-4528-a027-a367dd381a56.jpg?width=720"
+      ],
+      "url": "https://www.kigili.com/products/orta-lacivert-7-drop-slim-fit-sivri-yaka-kruvaze-duz-yunlu-takim-elbise-kssz1000001115107",
+      "slot": "suit",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "navy",
+        "black"
+      ],
+      "styles": [
+        "classic",
+        "smart"
+      ],
+      "category": "outerwear",
+      "fit": "men",
+      "price": 17999,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Orta Lacivert 7 Drop Slim Fit Dar Kesim Yünlü Sivri Yaka Kruvaze Takım Elbise",
+        "en": "Orta Lacivert 7 Drop Slim Fit Dar Kesim Yünlü Sivri Yaka Kruvaze Takım Elbise"
+      }
+    },
+    {
+      "id": "kigili-8010152542286",
+      "store": "kigili",
+      "garment": null,
+      "image": "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000051510_1_69348829-34da-45cd-9c16-efc4ce539973.jpg?width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000051510_1_69348829-34da-45cd-9c16-efc4ce539973.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000051510_2_2b58a7c0-1a0c-4af5-b825-13524a018986.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000051510_3_12e08e0f-d6dc-4f9a-be67-62e63c9971ac.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000051510_4_09bc1827-8ef4-47b8-b2f0-b310852b9c70.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000051510_5_93b13281-3082-4e97-ab63-6ac7f85716f2.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000051510_6_048a44bc-7b92-4b47-bd8d-a102abae0d97.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000051510_18_b7ac9fee-9a86-4a6a-a923-881261a1f384.jpg?width=720"
+      ],
+      "url": "https://www.kigili.com/products/orta-lacivert-6-drop-regular-fit-mono-yaka-yunlu-klasik-ceket-kk272000000515106",
+      "slot": "jacket",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "navy",
+        "black"
+      ],
+      "styles": [
+        "smart",
+        "classic"
+      ],
+      "category": "outerwear",
+      "fit": "men",
+      "price": 13999,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Orta Lacivert 6 Drop Regular Fit Standart Kesim Yün Karışımlı Kare Desenli Mono Yaka Klasik Ceket",
+        "en": "Orta Lacivert 6 Drop Regular Fit Standart Kesim Yün Karışımlı Kare Desenli Mono Yaka Klasik Ceket"
+      }
+    },
+    {
+      "id": "kigili-8007471169614",
+      "store": "kigili",
+      "garment": null,
+      "image": "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27D00000038520_1_5e119a52-f1d7-4c17-a148-a1851ac7a5c4.jpg?width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27D00000038520_1_5e119a52-f1d7-4c17-a148-a1851ac7a5c4.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27D00000038520_2_df592942-0bab-4367-895f-fe75f20eb2de.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27D00000038520_3_44b1bc44-c63d-498f-b990-d49735b5b64a.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27D00000038520_4_21653755-3063-4a90-8436-3037f99b682d.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27D00000038520_5_32deaf4e-50db-41fe-8fba-aa42ce35843a.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27D00000038520_6_749db847-215d-461d-8e73-a878a490baae.jpg?width=720"
+      ],
+      "url": "https://www.kigili.com/products/koyu-lacivert-regular-fit-bisiklet-yaka-pamuklu-triko-kazak-kk27d00000038520",
+      "slot": "layer",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "navy",
+        "black"
+      ],
+      "styles": [
+        "minimal",
+        "classic"
+      ],
+      "category": "tops",
+      "fit": "men",
+      "price": 3499,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Koyu Lacivert Bisiklet Yaka Regular Fit Çizgili Pamuklu Triko Kazak",
+        "en": "Koyu Lacivert Bisiklet Yaka Regular Fit Çizgili Pamuklu Triko Kazak"
+      }
+    },
+    {
+      "id": "kigili-7824086532174",
+      "store": "kigili",
+      "garment": null,
+      "image": "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KY26400000146610_1_955fb80f-eb12-4f15-9145-bb494ccbe5ef.jpg?width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KY26400000146610_1_955fb80f-eb12-4f15-9145-bb494ccbe5ef.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KY26400000146610_2_c37467f4-2e93-4188-86f9-420f93f7b31f.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KY26400000146610_3_9cbaabb6-afd2-4960-b32a-dcb66ebe77c0.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KY26400000146610_4_fb64c5a2-6c98-4fc9-96b5-2e58e6e45cf1.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KY26400000146610_5_dd94162b-67e1-4c6a-a062-eb0827e04fb9.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KY26400000146610_6_5b46b838-94cc-4f0f-bbd2-a94d66c2019d.jpg?width=720"
+      ],
+      "url": "https://www.kigili.com/products/acik-mavi-uzun-kol-regular-fit-pamuk-ekose-gomlek-ky26400000146610",
+      "slot": "shirt",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "sky",
+        "grey"
+      ],
+      "styles": [
+        "classic",
+        "smart"
+      ],
+      "category": "tops",
+      "fit": "men",
+      "price": 2299,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Açık Mavi Uzun Kol Regular Fit Klask Yaka Cepli %100 Pamuk Ekose Gömlek",
+        "en": "Açık Mavi Uzun Kol Regular Fit Klask Yaka Cepli %100 Pamuk Ekose Gömlek"
+      }
+    },
+    {
+      "id": "kigili-8008348368974",
+      "store": "kigili",
+      "garment": null,
+      "image": "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27300000007710_1_980d972a-2510-4be2-9626-6b1d104ef19a.jpg?width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27300000007710_1_980d972a-2510-4be2-9626-6b1d104ef19a.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27300000007710_2_dd890361-90ee-4c26-a07b-2ea719459bd5.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27300000007710_3_942442bc-bba5-4d9f-b616-849b78ac5564.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27300000007710_4_ed3435b9-f848-41bd-a032-eb23f8bbd3bb.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27300000007710_5_f872a974-80a0-4f17-94fa-ba6325576c5d.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27300000007710_6_6ec5ea71-2f32-4ca1-8924-0da80bdec1e5.jpg?width=720"
+      ],
+      "url": "https://www.kigili.com/products/orta-kahve-4-drop-relaxed-fit-duz-yunlu-klasik-pantolon-kk273000000077104",
+      "slot": "trousers",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "camel",
+        "black"
+      ],
+      "styles": [
+        "smart",
+        "workwear"
+      ],
+      "category": "bottoms",
+      "fit": "men",
+      "price": 6999,
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "name": {
+        "tr": "Orta Kahve 4 Drop Relaxed Fit Rahat Kesim Yünlü Düz Klasik Kumaş Pantolon",
+        "en": "Orta Kahve 4 Drop Relaxed Fit Rahat Kesim Yünlü Düz Klasik Kumaş Pantolon"
+      }
+    },
+    {
+      "id": "kigili-8008421769294",
+      "store": "kigili",
+      "garment": null,
+      "image": "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27320000008520_1_37cfd580-9f0a-4040-b780-f7178e1bf4b2.jpg?width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27320000008520_1_37cfd580-9f0a-4040-b780-f7178e1bf4b2.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27320000008520_2_fcfc8bc7-bbf1-4e1d-b99f-e24c17a26b3c.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27320000008520_3_474a0d3f-b16f-4ee1-afb2-fd58305e50bc.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27320000008520_4_dad38380-f9fb-4de9-8f72-1e26b91a52cc.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27320000008520_5_9c82e671-3b79-4145-95db-2dc16ab451a5.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27320000008520_6_c978069a-006f-49ed-b027-4d705f46080f.jpg?width=720"
+      ],
+      "url": "https://www.kigili.com/products/koyu-lacivert-regular-fit-duz-pamuklu-5-cep-denim-pantolon-kk27320000008520",
+      "slot": "denim",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "navy",
+        "denim"
+      ],
+      "styles": [
+        "street",
+        "minimal"
+      ],
+      "category": "bottoms",
+      "fit": "men",
+      "price": 3499,
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "name": {
+        "tr": "Koyu Lacivert Regular Fit Standart Kesim 5 Cep Pamuklu Denim Pantolon",
+        "en": "Koyu Lacivert Regular Fit Standart Kesim 5 Cep Pamuklu Denim Pantolon"
+      }
+    },
+    {
+      "id": "kigili-8007469662286",
+      "store": "kigili",
+      "garment": null,
+      "image": "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27C00000037Q20_1_c5f1293c-7ee1-4554-883e-249dd99679bb.jpg?width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27C00000037Q20_1_c5f1293c-7ee1-4554-883e-249dd99679bb.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27C00000037Q20_2_810b2b44-1679-4c4a-b0c5-56d0d6b01262.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27C00000037Q20_3_f4e645de-bce7-4cda-80e1-0fc0541fb23b.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27C00000037Q20_4_8efb9009-ac41-41b5-9254-ac00ed64d822.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27C00000037Q20_5_6eb40ea4-f168-4e43-897d-0abd6a776f64.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27C00000037Q20_6_3d7869c0-98eb-48a5-a0b9-3b87c383b0ec.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27C00000037Q20_7_8fc83648-5261-4a6e-af0a-99d4c41735e2.jpg?width=720"
+      ],
+      "url": "https://www.kigili.com/products/orta-antrasit-oversize-duz-kapusonlu-pamuklu-sweatshirt-kk27c00000037q20",
+      "slot": "sweat",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "styles": [
+        "street",
+        "sport"
+      ],
+      "category": "tops",
+      "fit": "men",
+      "price": 2999,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Orta Antrasit Kapüşonlu Regular Fit Pamuklu Sweatshirt",
+        "en": "Orta Antrasit Kapüşonlu Regular Fit Pamuklu Sweatshirt"
+      }
+    },
+    {
+      "id": "kigili-7753762046030",
+      "store": "kigili",
+      "garment": null,
+      "image": "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KYBSB00000003520_1_597a49e7-b987-4e59-b12f-4b59e50d5f45.jpg?width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KYBSB00000003520_1_597a49e7-b987-4e59-b12f-4b59e50d5f45.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KYBSB00000003520_2_232bcf00-5cc4-4352-8549-4d51e75a47dd.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KYBSB00000003520_8_1_1fa32b39-942c-4cba-a2ce-45fe6bc408ca.jpg?width=720"
+      ],
+      "url": "https://www.kigili.com/products/koyu-lacivert-regular-fit-bisiklet-yaka-pamuk-t-shirt-kybsb00000003520",
+      "slot": "tee",
+      "sleeve": "short",
+      "length": null,
+      "colors": [
+        "navy",
+        "black"
+      ],
+      "styles": [
+        "minimal",
+        "street"
+      ],
+      "category": "tops",
+      "fit": "men",
+      "price": 999,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Koyu Lacivert Bisiklet Yaka Regular Fit %100 Pamuk Basic Tişört",
+        "en": "Koyu Lacivert Bisiklet Yaka Regular Fit %100 Pamuk Basic Tişört"
+      }
+    },
+    {
+      "id": "kigili-8008347091022",
+      "store": "kigili",
+      "garment": null,
+      "image": "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000105420_1_14c959ce-73e3-4ae5-bb5a-69dc7c4e7262.jpg?width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000105420_1_14c959ce-73e3-4ae5-bb5a-69dc7c4e7262.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000105420_2_a7394f61-61f4-4776-b97a-58774fc5e887.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000105420_3_09397fbf-a03c-47eb-ac02-b7d91da1b185.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KSSZ100000105420_4_25404232-fc2e-4d66-8d77-fe3d6875f73e.jpg?width=720"
+      ],
+      "url": "https://www.kigili.com/products/koyu-fume-4-drop-relaxed-fit-mono-yaka-yunlu-duz-takim-elbise-kssz1000001054204",
+      "slot": "suit",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "styles": [
+        "classic",
+        "smart"
+      ],
+      "category": "outerwear",
+      "fit": "men",
+      "price": 15999,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Koyu Füme 4 Drop Relaxed Fit Rahat Kesim Yünlü Düz Mono Yaka Takım Elbise",
+        "en": "Koyu Füme 4 Drop Relaxed Fit Rahat Kesim Yünlü Düz Mono Yaka Takım Elbise"
+      }
+    },
+    {
+      "id": "kigili-8010152706126",
+      "store": "kigili",
+      "garment": null,
+      "image": "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000001710_1_d90fdc6e-9bae-4a9d-8fe1-33caf61215f6.jpg?width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000001710_1_d90fdc6e-9bae-4a9d-8fe1-33caf61215f6.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000001710_2_b86dc192-2948-4d34-987c-e0b7b95c5de2.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000001710_3_0e30bcfc-1346-4832-9966-8cf81431fd0d.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000001710_4_e3ae9529-f749-4918-85d5-ed424d56b9f9.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000001710_5_757429b0-328b-42a1-82c3-e95765d7d2a2.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000001710_6_43b94037-0f12-4734-810c-f25767d5045c.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27200000001710_7_6a2890bb-412a-4b9b-9e4f-645f6666cac4.jpg?width=720"
+      ],
+      "url": "https://www.kigili.com/products/orta-kahve-4-drop-relaxed-fit-mono-yaka-ekose-yunlu-klasik-ceket-kk272000000017104",
+      "slot": "jacket",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "camel",
+        "grey"
+      ],
+      "styles": [
+        "smart",
+        "classic"
+      ],
+      "category": "outerwear",
+      "fit": "men",
+      "price": 12999,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Orta Kahve 4 Drop Relaxed Fit Rahat Kesim Yünlü Ekose Desenli Mono Yaka Klasik Ceket",
+        "en": "Orta Kahve 4 Drop Relaxed Fit Rahat Kesim Yünlü Ekose Desenli Mono Yaka Klasik Ceket"
+      }
+    },
+    {
+      "id": "kigili-8069011800142",
+      "store": "kigili",
+      "garment": null,
+      "image": "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KKBSD170DZ001Q20_1.jpg?width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KKBSD170DZ001Q20_1.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KKBSD170DZ001Q20_2.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KKBSD170DZ001Q20_3.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KKBSD170DZ001Q20_4.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KKBSD170DZ001Q20_5.jpg?width=720"
+      ],
+      "url": "https://www.kigili.com/products/orta-antrasit-regular-fit-dugmeli-polo-yaka-triko-kazak-kkbsd170dz001q20",
+      "slot": "layer",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "styles": [
+        "minimal",
+        "classic"
+      ],
+      "category": "tops",
+      "fit": "men",
+      "price": 2799,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Orta Antrasit Regular Fit Düğmeli Polo Yaka Triko Kazak",
+        "en": "Orta Antrasit Regular Fit Düğmeli Polo Yaka Triko Kazak"
+      }
+    },
+    {
+      "id": "kigili-8010357571662",
+      "store": "kigili",
+      "garment": null,
+      "image": "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27400000008610_1_535821c3-06c7-4d37-9e21-2eaa864f8fa3.jpg?width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27400000008610_1_535821c3-06c7-4d37-9e21-2eaa864f8fa3.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27400000008610_2_ec28ed83-cfc3-4185-8f29-33314ec77a9d.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27400000008610_3_73a2823b-4852-48b4-a0e2-ce877d2aca1a.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27400000008610_4_e80eb7c5-2f93-4718-9867-b50be5565b9a.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27400000008610_5_9d20af20-7096-4eb0-908a-79317adf989e.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27400000008610_6_91244ff2-790b-4907-be6f-7151b56bfea8.jpg?width=720",
+        "https://cdn.shopify.com/s/files/1/0650/6889/2238/files/KK27400000008610_7_ca5428cd-ba2e-4e35-9b54-55f23ff7a113.jpg?width=720"
+      ],
+      "url": "https://www.kigili.com/products/acik-mavi-uzun-kol-regular-fit-ekose-pamuklu-gomlek-kk27400000008610",
+      "slot": "shirt",
+      "sleeve": "long",
+      "length": null,
+      "colors": [
+        "sky",
+        "grey"
+      ],
+      "styles": [
+        "classic",
+        "smart"
+      ],
+      "category": "tops",
+      "fit": "men",
+      "price": 2999,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "tr": "Açık Mavi Uzun Kol Regular Fit Ekose Pamuklu Kolay Ütülenebilir Klasik Gömlek",
+        "en": "Açık Mavi Uzun Kol Regular Fit Ekose Pamuklu Kolay Ütülenebilir Klasik Gömlek"
+      }
+    }
+  ],
+  "prizes": [
+    {
+      "id": "p5",
+      "kind": "percent",
+      "value": 5,
+      "weight": 20,
+      "label": {
+        "tr": "%5",
+        "en": "5%"
+      }
+    },
+    {
+      "id": "p10",
+      "kind": "percent",
+      "value": 10,
+      "weight": 30,
+      "label": {
+        "tr": "%10",
+        "en": "10%"
+      }
+    },
+    {
+      "id": "p15",
+      "kind": "percent",
+      "value": 15,
+      "weight": 22,
+      "label": {
+        "tr": "%15",
+        "en": "15%"
+      }
+    },
+    {
+      "id": "ship",
+      "kind": "shipping",
+      "value": 0,
+      "weight": 14,
+      "label": {
+        "tr": "Kargo",
+        "en": "Ship"
+      }
+    },
+    {
+      "id": "p20",
+      "kind": "percent",
+      "value": 20,
+      "weight": 10,
+      "label": {
+        "tr": "%20",
+        "en": "20%"
+      }
+    },
+    {
+      "id": "p25",
+      "kind": "percent",
+      "value": 25,
+      "weight": 4,
+      "label": {
+        "tr": "%25",
+        "en": "25%"
+      }
+    }
+  ],
+  "couponMinutes": {
+    "game": 180,
+    "takeover": 60
+  }
+}

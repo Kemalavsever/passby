@@ -1,0 +1,4255 @@
+{
+  "sourceLanguage" : "tr",
+  "strings" : {
+    "—" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—"
+          }
+        }
+      }
+    },
+    "%@ · %lld vitrin yayında" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %lld windows live"
+          }
+        }
+      }
+    },
+    "%@ hikâyesinde gördün · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seen in the %@ story · %@"
+          }
+        }
+      }
+    },
+    "%@ önündesin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You're at %@"
+          }
+        }
+      }
+    },
+    "%@ sitesinde gör" : {
+
+    },
+    "%@ vitrini seni fark etti" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ noticed you"
+          }
+        }
+      }
+    },
+    "%@ vitrininde baktın · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viewed at the %@ window · %@"
+          }
+        }
+      }
+    },
+    "%@ vitrininde denedin · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tried on at the %@ window · %@"
+          }
+        }
+      }
+    },
+    "%@ vitrinine bağlanılıyor…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connecting to the %@ window…"
+          }
+        }
+      }
+    },
+    "%@ vitrininin önünde durdun" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You stopped at the %@ window"
+          }
+        }
+      }
+    },
+    "%%%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        }
+      }
+    },
+    "%lld gün %lld sa" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lldd %2$lldh"
+          }
+        }
+      }
+    },
+    "%lld ürün" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld items"
+          }
+        }
+      }
+    },
+    "+150 Passby puan kazandın." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You earned +150 Passby points."
+          }
+        }
+      }
+    },
+    "Açık" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On"
+          }
+        }
+      }
+    },
+    "Ad" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        }
+      }
+    },
+    "Ad soyad" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Full name"
+          }
+        }
+      }
+    },
+    "Adım 1 · Tarzın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Step 1 · Your style"
+          }
+        }
+      }
+    },
+    "Adım 2 · Gizlilik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Step 2 · Privacy"
+          }
+        }
+      }
+    },
+    "Adın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your name"
+          }
+        }
+      }
+    },
+    "Adını ve soyadını yaz (en az 2 harf)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter your full name (at least 2 letters)."
+          }
+        }
+      }
+    },
+    "Aktif" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Active"
+          }
+        }
+      }
+    },
+    "Aktif kupon" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Active coupons"
+          }
+        }
+      }
+    },
+    "Alışveriş geçmişi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Purchase history"
+          }
+        }
+      }
+    },
+    "Alt (bel)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bottoms (waist)"
+          }
+        }
+      }
+    },
+    "Anonim" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anonymous"
+          }
+        }
+      }
+    },
+    "Anonim profilin gönderiliyor: beden, stil ve renkler. Adın paylaşılmaz." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sending your anonymous profile: size, style and colours. Your name is never shared."
+          }
+        }
+      }
+    },
+    "Ara toplam" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Subtotal"
+          }
+        }
+      }
+    },
+    "Arka plan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Background"
+          }
+        }
+      }
+    },
+    "Arka plan taraması açıldı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Background scanning turned on"
+          }
+        }
+      }
+    },
+    "Arka plan taraması kapatıldı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Background scanning turned off"
+          }
+        }
+      }
+    },
+    "Arka planda açık kalsın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep running in background"
+          }
+        }
+      }
+    },
+    "Avatarın ve beden önerilerin bunlara göre hesaplanır." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your avatar and size suggestions are based on these."
+          }
+        }
+      }
+    },
+    "Ayakkabı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shoes"
+          }
+        }
+      }
+    },
+    "Ayarlarda aç" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Settings"
+          }
+        }
+      }
+    },
+    "Aynadaki sen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You in the mirror"
+          }
+        }
+      }
+    },
+    "Aynayı kapat" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close the mirror"
+          }
+        }
+      }
+    },
+    "Az" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rarely"
+          }
+        }
+      }
+    },
+    "Bağladığın bilgisayarda teklif akışın ve tarayıcı bildirimleri." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your offer feed and browser notifications on a computer you link."
+          }
+        }
+      }
+    },
+    "Bağlan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect"
+          }
+        }
+      }
+    },
+    "Bağlanıyor…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connecting…"
+          }
+        }
+      }
+    },
+    "Bağlı bilgisayar yok" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No linked computers"
+          }
+        }
+      }
+    },
+    "Bağlı: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connected: %@"
+          }
+        }
+      }
+    },
+    "Başka bir %@ dene" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try another %@"
+          }
+        }
+      }
+    },
+    "Beden" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Size"
+          }
+        }
+      }
+    },
+    "Beden & stil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Size & style"
+          }
+        }
+      }
+    },
+    "Bedenin var: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your size is in: %@"
+          }
+        }
+      }
+    },
+    "Bedenler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sizes"
+          }
+        }
+      }
+    },
+    "Bedenlerin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your sizes"
+          }
+        }
+      }
+    },
+    "Bel" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waist"
+          }
+        }
+      }
+    },
+    "Belirtmek istemiyorum" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prefer not to say"
+          }
+        }
+      }
+    },
+    "Bildirim izni reddedildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notification permission denied"
+          }
+        }
+      }
+    },
+    "Bildirim izni verildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notification permission granted"
+          }
+        }
+      }
+    },
+    "Bildirimler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notifications"
+          }
+        }
+      }
+    },
+    "Bilgisayarda teklif gösterimi açıldı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offers on computer turned on"
+          }
+        }
+      }
+    },
+    "Bilgisayarda teklif gösterimi kapatıldı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offers on computer turned off"
+          }
+        }
+      }
+    },
+    "Bilgisayarda teklif göstermek açık. Reklam tercihlerinden kapatabilirsin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Showing offers on your computer is on. You can turn it off in Ad preferences."
+          }
+        }
+      }
+    },
+    "Bilgisayarda teklif göstermek kapalı. Reklam tercihlerinden açabilirsin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Showing offers on your computer is off. You can turn it on in Ad preferences."
+          }
+        }
+      }
+    },
+    "Bilgisayarım" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "My computer"
+          }
+        }
+      }
+    },
+    "Bilgisayarım (Passby Web)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "My computer (Passby Web)"
+          }
+        }
+      }
+    },
+    "Bilgisayarında Passby Web'i açıp ekrandaki QR'ı telefonunla okuttuğunda burada görünür. Bağlantıyı istediğin an buradan kaldırırsın." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Passby Web on your computer and scan its QR code with your phone; it will show up here. You can unlink it here at any time."
+          }
+        }
+      }
+    },
+    "Bilgisayarlar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Computers"
+          }
+        }
+      }
+    },
+    "Bir Passby vitrinine yaklaştığında burada belirir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "It appears here when you approach a Passby window."
+          }
+        }
+      }
+    },
+    "Bir vitrine bağlan, çarkı çevir; kazandığın kodlar burada birikir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect to a window and spin the wheel — the codes you win collect here."
+          }
+        }
+      }
+    },
+    "Bir vitrine bağlandığında burada ne gönderildiğini görürsün." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When you connect to a window, you'll see exactly what was sent here."
+          }
+        }
+      }
+    },
+    "Bir vitrini ele geçir" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Take over a window"
+          }
+        }
+      }
+    },
+    "Bir vitrinin önüne geldiğinde ve sana özel teklif çıktığında haber verir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lets you know when you reach a window and when there is an offer just for you."
+          }
+        }
+      }
+    },
+    "Birden fazla seçebilirsin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick as many as you like."
+          }
+        }
+      }
+    },
+    "Bitir ve vitrinleri keşfet" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish and explore windows"
+          }
+        }
+      }
+    },
+    "Bitiyor" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expiring"
+          }
+        }
+      }
+    },
+    "Bluetooth" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bluetooth"
+          }
+        }
+      }
+    },
+    "Bluetooth bu cihazda desteklenmiyor" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bluetooth isn't supported on this device"
+          }
+        }
+      }
+    },
+    "Bluetooth ile bulunan vitrin adresini kendisi söyler; yoksa Bonjour ile aranır." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A window found via Bluetooth tells its own address; otherwise it's discovered via Bonjour."
+          }
+        }
+      }
+    },
+    "Bluetooth ile bulundu · 2 m" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Found via Bluetooth · 2 m"
+          }
+        }
+      }
+    },
+    "Bluetooth ile doğrulandı · ekrana bağlısın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verified via Bluetooth · connected to the screen"
+          }
+        }
+      }
+    },
+    "Bluetooth izni reddedildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bluetooth permission denied"
+          }
+        }
+      }
+    },
+    "Bluetooth izni verildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bluetooth permission granted"
+          }
+        }
+      }
+    },
+    "Bluetooth izni yok — Ayarlar'dan aç" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Bluetooth permission — enable it in Settings"
+          }
+        }
+      }
+    },
+    "Bluetooth kapalı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bluetooth is off"
+          }
+        }
+      }
+    },
+    "Boy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Height"
+          }
+        }
+      }
+    },
+    "Bu bir prototiptir; gerçek ödeme alınmaz. Canlı sistemde mağazanın e-ticaret ödeme sayfasına kupon uygulanmış olarak yönlendirilirsin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is a prototype; no real payment is taken. In production you'd be sent to the store's checkout with the coupon already applied."
+          }
+        }
+      }
+    },
+    "Bu cihaz" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This device"
+          }
+        }
+      }
+    },
+    "Bu cihaz desteklemiyor" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not supported on this device"
+          }
+        }
+      }
+    },
+    "Bu cihazda QR okuyucu yok" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No QR scanner on this device"
+          }
+        }
+      }
+    },
+    "Bu e-posta ile kayıtlı bir hesap zaten var." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An account with this email already exists."
+          }
+        }
+      }
+    },
+    "Bu kodla eşleşen bir vitrin yok." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No window matches this code."
+          }
+        }
+      }
+    },
+    "Bu öneri telefonunda hesaplandı. Etkinliğin hiçbir mağazayla paylaşılmadı." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This suggestion was computed on your phone. Your activity was not shared with any store."
+          }
+        }
+      }
+    },
+    "Bu ürün, mağazanın şu anki vitrin teklifi olduğu için gösteriliyor." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shown because it is the store's current window offer."
+          }
+        }
+      }
+    },
+    "Bu vitrine ne gönderildi?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What did this window receive?"
+          }
+        }
+      }
+    },
+    "Bugüne kadarki etkinliklerin artık önerilerde kullanılmaz. Kuponların ve puanların etkilenmez." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your activity so far will no longer be used for suggestions. Your coupons and points are not affected."
+          }
+        }
+      }
+    },
+    "Bulunan vitrinler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Windows found"
+          }
+        }
+      }
+    },
+    "CANLI" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LIVE"
+          }
+        }
+      }
+    },
+    "Canlı ayna" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live mirror"
+          }
+        }
+      }
+    },
+    "Canlı ayna açık" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live mirror on"
+          }
+        }
+      }
+    },
+    "Canlı tarama" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live scan"
+          }
+        }
+      }
+    },
+    "Çark vitrinde döner; doğru anda durdur, kodu kap." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The wheel spins on the window — stop it at the right moment and grab the code."
+          }
+        }
+      }
+    },
+    "Çark yavaşlıyor…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The wheel is slowing down…"
+          }
+        }
+      }
+    },
+    "Çarkı çevir" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spin the wheel"
+          }
+        }
+      }
+    },
+    "Çarkı çevir, kazan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spin the wheel and win"
+          }
+        }
+      }
+    },
+    "Çarkı durdur!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop the wheel!"
+          }
+        }
+      }
+    },
+    "Cihaz izinleri" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Device permissions"
+          }
+        }
+      }
+    },
+    "Cihazlarım" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "My devices"
+          }
+        }
+      }
+    },
+    "Çıkış yap" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Log out"
+          }
+        }
+      }
+    },
+    "Çok fazla hatalı deneme. %lld saniye sonra tekrar dene." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too many failed attempts. Try again in %lld seconds."
+          }
+        }
+      }
+    },
+    "Cüzdan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wallet"
+          }
+        }
+      }
+    },
+    "Cüzdana dön" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back to wallet"
+          }
+        }
+      }
+    },
+    "Cüzdanında" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In your wallet"
+          }
+        }
+      }
+    },
+    "Davranışa göre kişiselleştir" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personalise from activity"
+          }
+        }
+      }
+    },
+    "Davranışa göre kişiselleştirme açıldı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activity-based personalisation turned on"
+          }
+        }
+      }
+    },
+    "Davranışa göre kişiselleştirme kapatıldı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activity-based personalisation turned off"
+          }
+        }
+      }
+    },
+    "Davranışıma göre kişiselleştir" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personalise from my activity"
+          }
+        }
+      }
+    },
+    "Demo" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demo"
+          }
+        }
+      }
+    },
+    "Demo modu açıldı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demo mode turned on"
+          }
+        }
+      }
+    },
+    "Demo modu kapatıldı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demo mode turned off"
+          }
+        }
+      }
+    },
+    "Demo yürüyüşü" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demo walk"
+          }
+        }
+      }
+    },
+    "Denemeyi kapat" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "End try-on"
+          }
+        }
+      }
+    },
+    "Desteklenmiyor" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not supported"
+          }
+        }
+      }
+    },
+    "Devam" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        }
+      }
+    },
+    "Dil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Language"
+          }
+        }
+      }
+    },
+    "Dokun, markanın sitesinde aç." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap to open on the brand's site."
+          }
+        }
+      }
+    },
+    "Doldurdukça öneriler isabetlenir" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The more you fill in, the sharper the picks"
+          }
+        }
+      }
+    },
+    "Dün denediğin ceket %20 indirimde" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The jacket you tried on yesterday is 20% off"
+          }
+        }
+      }
+    },
+    "DUR!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "STOP!"
+          }
+        }
+      }
+    },
+    "Durdur" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause"
+          }
+        }
+      }
+    },
+    "E-posta" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email"
+          }
+        }
+      }
+    },
+    "E-posta veya şifre hatalı." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incorrect email or password."
+          }
+        }
+      }
+    },
+    "Ekrana bağlan, kodun QR olarak düşsün." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect to the screen and get your code as a QR."
+          }
+        }
+      }
+    },
+    "Ekrandaki QR ile bağlan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect with the on-screen QR"
+          }
+        }
+      }
+    },
+    "En az 8 karakter, harf ve rakam" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At least 8 characters, letters and numbers"
+          }
+        }
+      }
+    },
+    "En üst seviyedesin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You've reached the top level"
+          }
+        }
+      }
+    },
+    "En yakın: %@ · %lld m" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nearest: %@ · %lld m"
+          }
+        }
+      }
+    },
+    "Erkek" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Men"
+          }
+        }
+      }
+    },
+    "Etiketlere dokunarak seç." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap the tags to choose."
+          }
+        }
+      }
+    },
+    "Fotoğrafı kaydet / paylaş" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save / share photo"
+          }
+        }
+      }
+    },
+    "Fotoğrafımı çek" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Take my photo"
+          }
+        }
+      }
+    },
+    "Geç" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip"
+          }
+        }
+      }
+    },
+    "Geçerli bir e-posta adresi gir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter a valid email address."
+          }
+        }
+      }
+    },
+    "Geçmiş" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "History"
+          }
+        }
+      }
+    },
+    "Geçmiş alışverişler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Past purchases"
+          }
+        }
+      }
+    },
+    "Geçmiş alışverişlerine uygun" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Matches your past purchases"
+          }
+        }
+      }
+    },
+    "Gerçek vitrin donanımı olmadan caddede yürüyormuş gibi simüle edilir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Simulates walking down the street without real window hardware."
+          }
+        }
+      }
+    },
+    "Giriş yap" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Log in"
+          }
+        }
+      }
+    },
+    "Gizlilik & Bağlantı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy & Connection"
+          }
+        }
+      }
+    },
+    "Göğüs" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chest"
+          }
+        }
+      }
+    },
+    "Gönderilmedi: ad, e-posta, alışveriş geçmişi, konum" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not sent: name, email, purchase history, location"
+          }
+        }
+      }
+    },
+    "Gönderilmedi: e-posta, konum geçmişi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not sent: email, location history"
+          }
+        }
+      }
+    },
+    "Görünmez" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invisible"
+          }
+        }
+      }
+    },
+    "Görünmez mod" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invisible mode"
+          }
+        }
+      }
+    },
+    "Görünmez mod açıldı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invisible mode turned on"
+          }
+        }
+      }
+    },
+    "Görünmez mod kapatıldı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invisible mode turned off"
+          }
+        }
+      }
+    },
+    "Görünmez moddasın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You're invisible"
+          }
+        }
+      }
+    },
+    "Görünmez moddayken hiçbir vitrine veri gönderilmez." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "While invisible, no data is sent to any window."
+          }
+        }
+      }
+    },
+    "Görünür" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visible"
+          }
+        }
+      }
+    },
+    "Görünür ol" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Become visible"
+          }
+        }
+      }
+    },
+    "Görünür ol ve bağlan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Become visible and connect"
+          }
+        }
+      }
+    },
+    "Görünürsün" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You're visible"
+          }
+        }
+      }
+    },
+    "Güçlü şifre" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Strong password"
+          }
+        }
+      }
+    },
+    "Günde en fazla 3" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At most 3 a day"
+          }
+        }
+      }
+    },
+    "Günde en fazla 3 teklif bildirimi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At most 3 offer notifications a day"
+          }
+        }
+      }
+    },
+    "Günde en fazla 8 teklif bildirimi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At most 8 offer notifications a day"
+          }
+        }
+      }
+    },
+    "Hadi başlayalım" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Let's go"
+          }
+        }
+      }
+    },
+    "Haftada en fazla 2 teklif bildirimi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At most 2 offer notifications a week"
+          }
+        }
+      }
+    },
+    "Harika, eksiksiz!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Great, all complete!"
+          }
+        }
+      }
+    },
+    "Hazırlanıyor…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getting ready…"
+          }
+        }
+      }
+    },
+    "Hemen Kullan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use now"
+          }
+        }
+      }
+    },
+    "Hemen Kullan · Online" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use now · Online"
+          }
+        }
+      }
+    },
+    "Henüz alışveriş yok" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No purchases yet"
+          }
+        }
+      }
+    },
+    "Henüz geçmiş kupon yok" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No past coupons yet"
+          }
+        }
+      }
+    },
+    "Henüz öneri yok" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No suggestions yet"
+          }
+        }
+      }
+    },
+    "Henüz paylaşım yok" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing shared yet"
+          }
+        }
+      }
+    },
+    "Henüz sinyal yok. Bir vitrine bağlanıp ürünlere baktıkça burada ilgi alanların belirir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No signals yet. As you connect to windows and look at products, your interests appear here."
+          }
+        }
+      }
+    },
+    "Henüz test edilmedi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not tested yet"
+          }
+        }
+      }
+    },
+    "Henüz vitrin duyulmadı. Mac'te Passby Vitrin uygulamasını aç ve telefonu yaklaştır." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No window heard yet. Open the Passby Vitrin app on the Mac and bring your phone closer."
+          }
+        }
+      }
+    },
+    "Hepsi isteğe bağlı; ne verdiysen o kadar çalışır." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All optional; Passby works with whatever you allow."
+          }
+        }
+      }
+    },
+    "Her \"Vitrini Ele Geçir\" bağlantısında hangi bilgilerin paylaşıldığının kaydı." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A record of what was shared on every \"Take Over the Window\" connection."
+          }
+        }
+      }
+    },
+    "Her vitrin bağlantısında bu seçim uygulanır." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applied to every window connection."
+          }
+        }
+      }
+    },
+    "Hesabı sil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete account"
+          }
+        }
+      }
+    },
+    "Hesabımı oluştur" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create my account"
+          }
+        }
+      }
+    },
+    "Hesabımı ve verilerimi sil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete my account and data"
+          }
+        }
+      }
+    },
+    "Hesabın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your account"
+          }
+        }
+      }
+    },
+    "Hesabın kalıcı olarak silinsin mi?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permanently delete your account?"
+          }
+        }
+      }
+    },
+    "Hesabın, tercihlerin ve izin geçmişin yalnızca bu cihazda saklanır; şifren Keychain'de özet olarak durur." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your account, preferences and consent history are stored only on this device; your password is kept as a hash in the Keychain."
+          }
+        }
+      }
+    },
+    "Hesabını oluştur" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create your account"
+          }
+        }
+      }
+    },
+    "Hesap" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Account"
+          }
+        }
+      }
+    },
+    "Hesap bilgileri güvenli alana kaydedilemedi." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't save your credentials to secure storage."
+          }
+        }
+      }
+    },
+    "Hiçbir vitrine veri gönderilmiyor, bildirim gelmiyor." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No data is sent to windows and no alerts arrive."
+          }
+        }
+      }
+    },
+    "Hikâyeyi izle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Watch story"
+          }
+        }
+      }
+    },
+    "Hoş geldin hediyesi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome gift"
+          }
+        }
+      }
+    },
+    "İlgi alanın: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your interest: %@"
+          }
+        }
+      }
+    },
+    "İlgi profili sıfırlandı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interest profile reset"
+          }
+        }
+      }
+    },
+    "İlgi profilimi sıfırla" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset my interest profile"
+          }
+        }
+      }
+    },
+    "İlgi profilin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your interest profile"
+          }
+        }
+      }
+    },
+    "İlgi profilin sıfırlansın mı?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset your interest profile?"
+          }
+        }
+      }
+    },
+    "İlgilendiğin kategoriler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Categories you like"
+          }
+        }
+      }
+    },
+    "indirim" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "off"
+          }
+        }
+      }
+    },
+    "İsteğe bağlı: vitrin ekranındaki QR kodu okutarak bağlanmak için." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optional: to connect by scanning the QR code on a window screen."
+          }
+        }
+      }
+    },
+    "İyi şifre" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Good password"
+          }
+        }
+      }
+    },
+    "İzin açık" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permissions on"
+          }
+        }
+      }
+    },
+    "İzin durumu değişti" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permission status changed"
+          }
+        }
+      }
+    },
+    "İzin geçmişi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consent history"
+          }
+        }
+      }
+    },
+    "İzin ver" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow"
+          }
+        }
+      }
+    },
+    "Kadın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Women"
+          }
+        }
+      }
+    },
+    "Kalça" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hips"
+          }
+        }
+      }
+    },
+    "Kaldığın yerden devam et; kuponların seni bekliyor." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick up where you left off — your coupons are waiting."
+          }
+        }
+      }
+    },
+    "Kalıp" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fit"
+          }
+        }
+      }
+    },
+    "Kalıp tercihin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your fit"
+          }
+        }
+      }
+    },
+    "Kamera" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camera"
+          }
+        }
+      }
+    },
+    "Kamera izni bekleniyor" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waiting for camera permission"
+          }
+        }
+      }
+    },
+    "Kamera izni kapalı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camera access is off"
+          }
+        }
+      }
+    },
+    "Kamera izni reddedildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camera access denied"
+          }
+        }
+      }
+    },
+    "Kamera izni verildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camera access granted"
+          }
+        }
+      }
+    },
+    "Kamerayı aç, üzerimde gör" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn on camera, see it on me"
+          }
+        }
+      }
+    },
+    "Kapalı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Off"
+          }
+        }
+      }
+    },
+    "Kapalıyken yakındaki gerçek Passby vitrinleri (ör. Passby Vitrin çalışan Mac) Bluetooth ile aranır." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When off, real nearby Passby windows (e.g. a Mac running Passby Vitrin) are found via Bluetooth."
+          }
+        }
+      }
+    },
+    "Kapat" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "Kargo" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shipping"
+          }
+        }
+      }
+    },
+    "Kasada bu QR kodu okut ya da online alışverişte kodu kullan." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scan this QR at the till or use the code online."
+          }
+        }
+      }
+    },
+    "Kategoriler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Categories"
+          }
+        }
+      }
+    },
+    "Kavak Denim · bugün 23:59'a kadar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kavak Denim · until 23:59 today"
+          }
+        }
+      }
+    },
+    "Kavak Denim önündesin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You're at Kavak Denim"
+          }
+        }
+      }
+    },
+    "Kavak vitrininde denedin · dün" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tried on at Kavak · yesterday"
+          }
+        }
+      }
+    },
+    "Kaydedildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved"
+          }
+        }
+      }
+    },
+    "Kaydedilen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved"
+          }
+        }
+      }
+    },
+    "Kaydet" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        }
+      }
+    },
+    "Kaydettiklerinde" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In your saved items"
+          }
+        }
+      }
+    },
+    "Kayıt ol" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign up"
+          }
+        }
+      }
+    },
+    "Kayıtlar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Records"
+          }
+        }
+      }
+    },
+    "Kayıttan çıkar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove from saved"
+          }
+        }
+      }
+    },
+    "Kaynak: Passby'daki etkinliğin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Source: your activity in Passby"
+          }
+        }
+      }
+    },
+    "Kaynak: senin kaydın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Source: you saved it"
+          }
+        }
+      }
+    },
+    "Kaynak: Tarzım (senin verdiğin bilgiler)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Source: My style (information you gave)"
+          }
+        }
+      }
+    },
+    "Kazandın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You won"
+          }
+        }
+      }
+    },
+    "Kazandın: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You won: %@"
+          }
+        }
+      }
+    },
+    "Keşfet" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discover"
+          }
+        }
+      }
+    },
+    "Kilo" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weight"
+          }
+        }
+      }
+    },
+    "Kişisel" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personal"
+          }
+        }
+      }
+    },
+    "Kişisel paylaşımda vitrin önerilerini bunlarla eşleştirir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "With personal sharing, windows match their picks to these."
+          }
+        }
+      }
+    },
+    "Kişisel profilim" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "My personal profile"
+          }
+        }
+      }
+    },
+    "Kişisel profilin gönderiliyor: adın, bedenin ve geçmiş alışverişlerin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sending your personal profile: your name, size and past purchases."
+          }
+        }
+      }
+    },
+    "Kişiselleştirme" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personalisation"
+          }
+        }
+      }
+    },
+    "Kısıtlı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restricted"
+          }
+        }
+      }
+    },
+    "Kombin toplamı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Outfit total"
+          }
+        }
+      }
+    },
+    "Kombindeki ürünler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Items in this outfit"
+          }
+        }
+      }
+    },
+    "Kombini vitrinde üzerinde gör" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See the outfit on you in the window"
+          }
+        }
+      }
+    },
+    "Kontrol ediliyor…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking…"
+          }
+        }
+      }
+    },
+    "Kontrol her zaman sende" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You're always in control"
+          }
+        }
+      }
+    },
+    "Kontrol sende" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You're in control"
+          }
+        }
+      }
+    },
+    "Konum" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location"
+          }
+        }
+      }
+    },
+    "Konum izni reddedildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location permission denied"
+          }
+        }
+      }
+    },
+    "Konum izni verildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location permission granted"
+          }
+        }
+      }
+    },
+    "Kullan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use"
+          }
+        }
+      }
+    },
+    "KULLANILDI" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "USED"
+          }
+        }
+      }
+    },
+    "Kullanılıyor" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In use"
+          }
+        }
+      }
+    },
+    "Kullanım ve gizlilik koşulları kabul edildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terms of use and privacy policy accepted"
+          }
+        }
+      }
+    },
+    "Kupon (%@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coupon (%@)"
+          }
+        }
+      }
+    },
+    "Kupon cüzdanına eklendi. QR kod vitrinde de görünüyor." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coupon added to your wallet. The QR code is on the window too."
+          }
+        }
+      }
+    },
+    "Kupon QR kodu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coupon QR code"
+          }
+        }
+      }
+    },
+    "Kupon uygulandı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coupon applied"
+          }
+        }
+      }
+    },
+    "Kuponu uygula ve öde" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apply coupon and pay"
+          }
+        }
+      }
+    },
+    "Kuponunu kullan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use your coupon"
+          }
+        }
+      }
+    },
+    "Mağazada kullandım" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I used it in store"
+          }
+        }
+      }
+    },
+    "Merhaba %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello %@"
+          }
+        }
+      }
+    },
+    "Merhaba, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hi, %@"
+          }
+        }
+      }
+    },
+    "Merhaba!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello!"
+          }
+        }
+      }
+    },
+    "Nasıl puan kazanırım?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How do I earn points?"
+          }
+        }
+      }
+    },
+    "Ne paylaşacağına, teklifleri nerede ve ne sıklıkla göreceğine sen karar verirsin. Her izin kaydı cihazında saklanır." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You decide what to share and where and how often you see offers. Every consent record stays on your device."
+          }
+        }
+      }
+    },
+    "Ne sıklıkla?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How often?"
+          }
+        }
+      }
+    },
+    "Neden bunu görüyorum?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Why am I seeing this?"
+          }
+        }
+      }
+    },
+    "Normal" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Normal"
+          }
+        }
+      }
+    },
+    "Ödeme adımı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checkout"
+          }
+        }
+      }
+    },
+    "Ödüllerin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your rewards"
+          }
+        }
+      }
+    },
+    "Ölçülerin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your measurements"
+          }
+        }
+      }
+    },
+    "Ölçülerine göre" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fitted to your measurements"
+          }
+        }
+      }
+    },
+    "Ölçülerine göre ölçeklenir; vitrinde kıyafetleri bunun üzerinde denersin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scaled to your measurements — you try clothes on it in the window."
+          }
+        }
+      }
+    },
+    "Ölçülerine göre üst beden önerimiz: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Based on your measurements we suggest top size %@"
+          }
+        }
+      }
+    },
+    "Öne çıkan kampanyalar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Featured campaigns"
+          }
+        }
+      }
+    },
+    "Önerilen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recommended"
+          }
+        }
+      }
+    },
+    "Önizleme modu (vitrin çevrimdışı)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preview mode (window offline)"
+          }
+        }
+      }
+    },
+    "Önünden geçtiğin vitrinin yayınını duyar. Telefonun kendisi hiçbir şey yayınlamaz." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hears the broadcast of windows you pass. Your phone itself broadcasts nothing."
+          }
+        }
+      }
+    },
+    "Oturumu bitir" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "End session"
+          }
+        }
+      }
+    },
+    "Oyna & kazan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play & win"
+          }
+        }
+      }
+    },
+    "Passby kuponlarıyla yaptığın alışverişler burada görünür." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Purchases made with Passby coupons appear here."
+          }
+        }
+      }
+    },
+    "Passby Link (Bluetooth)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passby Link (Bluetooth)"
+          }
+        }
+      }
+    },
+    "Passby puan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passby points"
+          }
+        }
+      }
+    },
+    "Passby verini satmaz, seni gizlice izlemez. Bu sayfadaki her değişiklik izin geçmişine yazılır." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passby never sells your data or tracks you secretly. Every change on this page is written to your consent history."
+          }
+        }
+      }
+    },
+    "Passby'li mağazaların önünden geçerken vitrin ekranı seni fark eder. Dokun, ekran senin olsun: sana özel ürünler, sanal deneme, indirim çarkı." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "As you pass Passby stores, the window screen notices you. Tap and it's yours: picks for you, virtual try-on and a discount wheel."
+          }
+        }
+      }
+    },
+    "Paylaşılan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shared"
+          }
+        }
+      }
+    },
+    "Paylaşılmayan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not shared"
+          }
+        }
+      }
+    },
+    "Paylaşım seviyesi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sharing level"
+          }
+        }
+      }
+    },
+    "Paylaşım seviyesi: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sharing level: %@"
+          }
+        }
+      }
+    },
+    "Paylaşım seviyesi: Kişisel profil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sharing level: Personal profile"
+          }
+        }
+      }
+    },
+    "Paylaşım seviyesi: Sadece anonim veri" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sharing level: Anonymous data only"
+          }
+        }
+      }
+    },
+    "Profil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profile"
+          }
+        }
+      }
+    },
+    "Profil tamamlama" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profile completion"
+          }
+        }
+      }
+    },
+    "Profilin, kuponların, izin geçmişin ve Keychain'deki şifre özetin bu cihazdan silinir. Bu işlem geri alınamaz." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your profile, coupons, consent history and the password hash in Keychain will be removed from this device. This can't be undone."
+          }
+        }
+      }
+    },
+    "Puan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Points"
+          }
+        }
+      }
+    },
+    "QR ile bağlan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect with QR"
+          }
+        }
+      }
+    },
+    "Reddedildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Denied"
+          }
+        }
+      }
+    },
+    "Reklam tercihleri" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ad preferences"
+          }
+        }
+      }
+    },
+    "Reklam tercihlerin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your ad preferences"
+          }
+        }
+      }
+    },
+    "Reklam tercihlerini yönet" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manage ad preferences"
+          }
+        }
+      }
+    },
+    "Renkler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Colours"
+          }
+        }
+      }
+    },
+    "Sadece anonim veri" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anonymous data only"
+          }
+        }
+      }
+    },
+    "sana özel" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "just for you"
+          }
+        }
+      }
+    },
+    "Sanal deneme" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Virtual try-on"
+          }
+        }
+      }
+    },
+    "Sanal olarak dene" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try it on virtually"
+          }
+        }
+      }
+    },
+    "Seni biraz tanıyalım, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Let's get to know you, %@"
+          }
+        }
+      }
+    },
+    "Senin için" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For you"
+          }
+        }
+      }
+    },
+    "Senin için seçildi · %lld/%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Picked for you · %1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "Sevdiğin renk: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A colour you love: %@"
+          }
+        }
+      }
+    },
+    "Sevdiğin renkler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Colours you love"
+          }
+        }
+      }
+    },
+    "Seviye" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Level"
+          }
+        }
+      }
+    },
+    "Şifre" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Password"
+          }
+        }
+      }
+    },
+    "Şifre en az 8 karakter olmalı; harf ve rakam içermeli." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Password must be at least 8 characters and contain letters and numbers."
+          }
+        }
+      }
+    },
+    "Şifren bu cihazda PBKDF2 ile özetlenip Keychain'de saklanır; hiçbir sunucuya gönderilmez." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your password is hashed with PBKDF2 and kept in this device's Keychain — it's never sent to any server."
+          }
+        }
+      }
+    },
+    "Şifreyi gizle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide password"
+          }
+        }
+      }
+    },
+    "Şifreyi göster" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show password"
+          }
+        }
+      }
+    },
+    "şimdi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "now"
+          }
+        }
+      }
+    },
+    "Şimdilik kupon yok" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No coupons yet"
+          }
+        }
+      }
+    },
+    "Simülatörde Bluetooth olmadığı için her zaman açık." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Always on in the Simulator because it has no Bluetooth."
+          }
+        }
+      }
+    },
+    "Sistem ayarlarındaki gerçek durum gösterilir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows the real status from system settings."
+          }
+        }
+      }
+    },
+    "Sıfırla" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset"
+          }
+        }
+      }
+    },
+    "Sık" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Often"
+          }
+        }
+      }
+    },
+    "Sıklık" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frequency"
+          }
+        }
+      }
+    },
+    "Son 24 saatte gönderilen: %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sent in the last 24 hours: %lld"
+          }
+        }
+      }
+    },
+    "Son etkinliklerinden çıkarıldı; zamanla söner." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Derived from your recent activity; fades over time."
+          }
+        }
+      }
+    },
+    "Son giriş: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last sign-in: %@"
+          }
+        }
+      }
+    },
+    "Son gün: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valid until: %@"
+          }
+        }
+      }
+    },
+    "Sonra doldururum" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I'll do this later"
+          }
+        }
+      }
+    },
+    "Sonraki seviyeye %lld puan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld points to the next level"
+          }
+        }
+      }
+    },
+    "Sonraki vitrine geç" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip to next window"
+          }
+        }
+      }
+    },
+    "Sorulmadı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not asked"
+          }
+        }
+      }
+    },
+    "Sponsorlu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sponsored"
+          }
+        }
+      }
+    },
+    "Sponsorlu · Vitrin hikâyesi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sponsored · Window story"
+          }
+        }
+      }
+    },
+    "Stil etiketleri" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Style tags"
+          }
+        }
+      }
+    },
+    "Stiller" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Styles"
+          }
+        }
+      }
+    },
+    "Şu an %@ mağazasının önündesin. Vitrine bak ve sana özel %%%lld indirim kodunu yakala!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You're right outside %@. Look at the window and catch your personal %lld%% discount code!"
+          }
+        }
+      }
+    },
+    "Şu an önündesin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You're right here"
+          }
+        }
+      }
+    },
+    "Sunucu adresi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server address"
+          }
+        }
+      }
+    },
+    "Sunum" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presentation"
+          }
+        }
+      }
+    },
+    "SÜRESİ DOLDU" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EXPIRED"
+          }
+        }
+      }
+    },
+    "Sürüm 2.0 · Akıllı vitrin prototipi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version 2.0 · Smart window prototype"
+          }
+        }
+      }
+    },
+    "Tanıtımı yeniden göster" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show the intro again"
+          }
+        }
+      }
+    },
+    "Tarz" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Style"
+          }
+        }
+      }
+    },
+    "Tarzım" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "My style"
+          }
+        }
+      }
+    },
+    "Tarzım bölümünü doldurdukça burada sana uygun teklifler belirir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "As you fill in My style, offers that suit you appear here."
+          }
+        }
+      }
+    },
+    "Tarzın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your style"
+          }
+        }
+      }
+    },
+    "Tarzın: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your style: %@"
+          }
+        }
+      }
+    },
+    "Tarzına göre seçildi. Profil → Reklam tercihleri'nden etkinliğine göre de kişiselleştirebilirsin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Picked for your style. You can also personalise from your activity in Profile → Ad preferences."
+          }
+        }
+      }
+    },
+    "Tarzına ve vitrinlerdeki etkinliğine göre seçildi." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Picked for your style and your activity at windows."
+          }
+        }
+      }
+    },
+    "Teklif akışın ve cüzdanın bağlı bilgisayarda da görünür." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your offer feed and wallet also appear on a linked computer."
+          }
+        }
+      }
+    },
+    "Teklif sıklığı: Az" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offer frequency: Rarely"
+          }
+        }
+      }
+    },
+    "Teklif sıklığı: Normal" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offer frequency: Normal"
+          }
+        }
+      }
+    },
+    "Teklif sıklığı: Sık" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offer frequency: Often"
+          }
+        }
+      }
+    },
+    "Teklifler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offers"
+          }
+        }
+      }
+    },
+    "Teklifler seni bulsun" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Let offers find you"
+          }
+        }
+      }
+    },
+    "Teklifleri nerede göreyim?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Where should I see offers?"
+          }
+        }
+      }
+    },
+    "Tekrar hoş geldin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome back"
+          }
+        }
+      }
+    },
+    "Telefon bildirimleri" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phone notifications"
+          }
+        }
+      }
+    },
+    "Telefon cebindeyken de yakındaki vitrinleri Bluetooth ile fark eder. Telefonun hiçbir şey yayınlamaz, yalnızca dinler." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notices nearby windows via Bluetooth even with your phone in your pocket. Your phone broadcasts nothing; it only listens."
+          }
+        }
+      }
+    },
+    "Telefonda teklif bildirimi açıldı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offer notifications on phone turned on"
+          }
+        }
+      }
+    },
+    "Telefonda teklif bildirimi kapatıldı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offer notifications on phone turned off"
+          }
+        }
+      }
+    },
+    "Tercihlerin, kuponların ve izin geçmişin hesabında güvenle saklansın." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep your preferences, coupons and consent history safe in your account."
+          }
+        }
+      }
+    },
+    "Test et" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test"
+          }
+        }
+      }
+    },
+    "Toplam" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Total"
+          }
+        }
+      }
+    },
+    "Tüm verilerin yalnızca bu cihazda saklanır. Hesabından dışa aktarabilir ya da tamamen silebilirsin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All your data stays on this device. You can export or fully delete it from your account."
+          }
+        }
+      }
+    },
+    "Ücretsiz" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Free"
+          }
+        }
+      }
+    },
+    "Ücretsiz kargo" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Free shipping"
+          }
+        }
+      }
+    },
+    "Unisex" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unisex"
+          }
+        }
+      }
+    },
+    "Üst" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tops"
+          }
+        }
+      }
+    },
+    "Üyelik: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Member since %@"
+          }
+        }
+      }
+    },
+    "Uygula" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apply"
+          }
+        }
+      }
+    },
+    "Üzerimde dene" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try it on me"
+          }
+        }
+      }
+    },
+    "Vazgeç" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "Verdiğin ya da geri aldığın her izin, zamanıyla birlikte burada tutulur. Kayıtlar silinemez; hesap silinince tamamen yok olur." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Every permission you grant or revoke is kept here with its timestamp. Records can't be edited; they disappear only when you delete your account."
+          }
+        }
+      }
+    },
+    "Verilerimi dışa aktar (JSON)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export my data (JSON)"
+          }
+        }
+      }
+    },
+    "Vitrin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Windows"
+          }
+        }
+      }
+    },
+    "Vitrin çarkı ödülü" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Window wheel prize"
+          }
+        }
+      }
+    },
+    "Vitrin ekranına bağlısın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connected to the window display"
+          }
+        }
+      }
+    },
+    "Vitrin ekranına iletildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delivered to the window display"
+          }
+        }
+      }
+    },
+    "Vitrin ekranında QR'ın altında yazar." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "It's written under the QR on the window screen."
+          }
+        }
+      }
+    },
+    "Vitrin ekranında şu an" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On the window right now"
+          }
+        }
+      }
+    },
+    "Vitrin ekranındaki kodu aşağıya yazarak da bağlanabilirsin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can also connect by typing the code shown on the window screen below."
+          }
+        }
+      }
+    },
+    "Vitrin ekranındaki QR'ı çerçeveye al" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frame the QR on the window screen"
+          }
+        }
+      }
+    },
+    "Vitrin ekranları sana özel içeriği yalnızca sen “Vitrini Ele Geçir” dediğinde gösterir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Window screens show content just for you only when you tap “Take over the window”."
+          }
+        }
+      }
+    },
+    "Vitrin kamerasında üzerimde dene" : {
+
+    },
+    "Vitrin kamerasında üzerinde" : {
+
+    },
+    "Vitrin Kaşifi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Window Explorer"
+          }
+        }
+      }
+    },
+    "Vitrin kaynağı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Window source"
+          }
+        }
+      }
+    },
+    "Vitrin kodu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Window code"
+          }
+        }
+      }
+    },
+    "Vitrin Meraklısı" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Window Shopper"
+          }
+        }
+      }
+    },
+    "Vitrin sana hangi kalıpları göstersin?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Which fits should windows show you?"
+          }
+        }
+      }
+    },
+    "Vitrin seni adınla karşılar, geçmiş alışverişlerinle eşleştirir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The window greets you by name and matches your past purchases."
+          }
+        }
+      }
+    },
+    "Vitrin seni ne kadar tanısın, teklifler neye göre seçilsin? Hepsini sonradan Profil'den değiştirebilirsin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How well should windows know you, and what should offers be based on? You can change all of this later in Profile."
+          }
+        }
+      }
+    },
+    "Vitrin seni tanısın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Let the window know you"
+          }
+        }
+      }
+    },
+    "Vitrin sunucusu (Wi‑Fi)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Window server (Wi‑Fi)"
+          }
+        }
+      }
+    },
+    "Vitrin sunucusuna ulaşılamıyor" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can't reach the window server"
+          }
+        }
+      }
+    },
+    "Vitrin teklifi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Window offer"
+          }
+        }
+      }
+    },
+    "Vitrin Ustası" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Window Master"
+          }
+        }
+      }
+    },
+    "Vitrin yalnızca beden ve tarzını görür. Kim olduğunu bilmez." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The window only sees your size and style. It never knows who you are."
+          }
+        }
+      }
+    },
+    "Vitrinde baktığın ve denediğin ürünlerin indirimleri telefonuna, istersen bilgisayarına da gelir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discounts on what you looked at and tried on in the window come to your phone, and to your computer if you like."
+          }
+        }
+      }
+    },
+    "Vitrindeki avatarın" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your window avatar"
+          }
+        }
+      }
+    },
+    "Vitrine bak, sana özel %%%lld indirimi yakala!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Look at the window and catch your %lld%% discount!"
+          }
+        }
+      }
+    },
+    "Vitrine bak: 3… 2… 1…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Look at the window: 3… 2… 1…"
+          }
+        }
+      }
+    },
+    "Vitrine bak! Çark dönüyor…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Look at the window! The wheel is spinning…"
+          }
+        }
+      }
+    },
+    "vitrine özel indirim" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "window-only discount"
+          }
+        }
+      }
+    },
+    "Vitrine ulaşılamadı, tekrar dene." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't reach the window, try again."
+          }
+        }
+      }
+    },
+    "Vitrine ulaşılamadı, yalnızca önizleme" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Window unreachable — preview only"
+          }
+        }
+      }
+    },
+    "Vitrini Ele Geçir" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Take Over the Window"
+          }
+        }
+      }
+    },
+    "Vitrinin kamerası seni yalnızca bu ekranda gösterir. Görüntü kaydedilmez; işleme vitrinde yapılır." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The window's camera shows you only on this screen. Nothing is recorded; processing happens on the window."
+          }
+        }
+      }
+    },
+    "Vitrinin önünde duruyorsun — Keşfet'teki kartla bağlan." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You're in front of a window — connect with the card in Discover."
+          }
+        }
+      }
+    },
+    "Vitrinler sana ne göstereceğini buna göre seçer. İstediğin zaman Profil → Tarzım'dan değiştirebilirsin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Windows use this to pick what to show you. Change it any time in Profile → My style."
+          }
+        }
+      }
+    },
+    "Vitrinler seni adınla karşılar." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Windows greet you by name."
+          }
+        }
+      }
+    },
+    "Vitrinler seni fark etmiyor, hiçbir veri gönderilmiyor." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Windows don't notice you and no data is sent."
+          }
+        }
+      }
+    },
+    "Vitrinler seni tanısın." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Let the windows know you."
+          }
+        }
+      }
+    },
+    "Vitrinler seni yalnızca beden ve tarzınla tanır." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Windows only know your size and style."
+          }
+        }
+      }
+    },
+    "Vitrinlerde baktığın ve denediğin ürünler “Senin için” tekliflerini şekillendirsin. Veriler cihazında kalır." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Let what you look at and try on in windows shape your “For you” offers. Data stays on your device."
+          }
+        }
+      }
+    },
+    "Vitrinlerde baktığın, denediğin, kaydettiğin ürünler ve önünde durduğun vitrinler “Senin için” akışını şekillendirir. Veriler cihazında kalır; 30 günden eski sinyaller kullanılmaz." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Products you look at, try on and save, and the windows you stop at, shape your “For you” feed. Data stays on your device; signals older than 30 days are never used."
+          }
+        }
+      }
+    },
+    "Vitrinlere gönderilenler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sent to windows"
+          }
+        }
+      }
+    },
+    "Ya da kodu yaz" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Or type the code"
+          }
+        }
+      }
+    },
+    "Yakındaki vitrinler aranıyor" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Looking for nearby windows"
+          }
+        }
+      }
+    },
+    "Yakındaki vitrinler dinleniyor" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listening for nearby windows"
+          }
+        }
+      }
+    },
+    "Yalnızca tarz" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Style only"
+          }
+        }
+      }
+    },
+    "Yerel ağ izni reddedildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local network permission denied"
+          }
+        }
+      }
+    },
+    "Yerel ağ izni verildi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local network permission granted"
+          }
+        }
+      }
+    },
+    "Yürü" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Walk"
+          }
+        }
+      }
+    },
+    "Zayıf şifre" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weak password"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

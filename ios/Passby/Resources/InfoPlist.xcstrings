@@ -1,0 +1,86 @@
+{
+  "sourceLanguage" : "tr",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passby"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passby"
+          }
+        }
+      }
+    },
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Passby"
+          }
+        }
+      }
+    },
+    "NSBluetoothAlwaysUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passby uses Bluetooth to hear the broadcast of smart store windows you walk past. Your phone broadcasts nothing and your identity is never shared."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passby, önünden geçtiğin akıllı vitrinlerin yayınını duymak için Bluetooth kullanır. Telefonun hiçbir şey yayınlamaz, kimliğin paylaşılmaz."
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passby uses the camera to read the QR code on a store window screen and connect to it. No images are stored."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passby, vitrin ekranındaki QR kodu okuyup o vitrine bağlanmak için kamerayı kullanır. Görüntü kaydedilmez."
+          }
+        }
+      }
+    },
+    "NSLocalNetworkUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passby uses the local network to find store window displays on Wi‑Fi and send your personalised content to the screen."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passby, mağaza vitrin ekranlarını Wi‑Fi ağında bulmak ve sana özel içeriği ekrana göndermek için yerel ağı kullanır."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

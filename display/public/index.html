@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Passby Vitrin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="viewport">
+    <div id="stage">
+      <div id="awning"></div>
+      <header class="topbar">
+        <div class="store">
+          <div class="store-badge" id="storeBadge"></div>
+          <div>
+            <div class="store-name" id="storeName"></div>
+            <div class="store-tagline" id="storeTagline"></div>
+          </div>
+        </div>
+        <div class="status">
+          <span class="status-pill" id="statusPill"><i></i><span id="statusText"></span></span>
+          <span class="brand" id="brand"></span>
+        </div>
+      </header>
+      <main id="scene"></main>
+      <footer class="ticker">
+        <div class="ticker-track" id="ticker"></div>
+      </footer>
+    </div>
+  </div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+*.xcresult
+node_modules/
+display/.link-secret
+mac-vitrin/build/
+# Çalışma sırasında oluşan dosyalar (sunucu yeniden üretir)
+display/.garments/
+display/.metrics.json
+display/.coupons.json
+.claude/settings.local.json
+*.xcuserstate

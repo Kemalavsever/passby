@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "passby-vitrin",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["display/server.mjs"],
+      "port": 8787
+    }
+  ]
+}
