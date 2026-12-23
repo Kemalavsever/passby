@@ -43,6 +43,7 @@ final class Account {
     var shareLevelRaw: String
     var backgroundScanning: Bool
     var incognito: Bool
+    var automaticScreenID: UUID?
     var demoMode: Bool
 
     // Reklam ve teklif tercihleri (v2). Varsayılan değerler eski kayıtların taşınmasını sağlar.

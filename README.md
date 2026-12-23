@@ -15,6 +15,8 @@ tamamen vektör çizimler (tenteli vitrin, manken, kıyafetler). Logo: "P" + yay
 
 ---
 
+Zero 2 W ve kablosuz TV kurulumu için [Pi kurulum rehberini](pi/README.md) kullan.
+
 ## Hızlı başlangıç
 
 **1. Vitrin sunucusu**
@@ -270,5 +272,4 @@ display/public/                     vitrin ekranı (durum makinesi, çizimler, Q
 
 ## Geliştirme notu: test hesabı
 
-Geliştirme sırasında bu Mac'teki iPhone 17 simülatöründe şu test hesabı oluşturuldu (yalnızca o simülatörde
-vardır): `demo@passby.test` / `vitrin2026`. Kendi hesabını kayıt ekranından oluşturabilirsin.
+Test etmek için kayıt ekranından kendi hesabını oluşturabilirsin. Test hesabı giriş bilgilerini GitHub'a yüklemeyin.

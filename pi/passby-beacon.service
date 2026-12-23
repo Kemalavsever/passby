@@ -1,0 +1,18 @@
+[Unit]
+Description=Passby Bluetooth LE yayini
+Wants=network-online.target
+Requires=bluetooth.service passby-display.service
+After=network-online.target bluetooth.service passby-display.service
+
+[Service]
+Type=simple
+User=vitrin
+WorkingDirectory=/home/vitrin/passby
+ExecStartPre=+/usr/sbin/rfkill unblock bluetooth
+ExecStartPre=+/usr/bin/bluetoothctl power on
+ExecStart=/usr/bin/python3 /home/vitrin/passby/pi/beacon.py --store kavak
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

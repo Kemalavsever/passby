@@ -166,7 +166,9 @@ function showIdle() {
         later(refreshQR, 5000);
       }
     };
-    refreshQR();
+    const localDisplay = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+    const tvMode = params.get('view') === 'tv' || (!localDisplay && !location.search);
+    if (!tvMode) refreshQR();
 
     const feature = h('div', { class: 'feature' });
     const paint = () => {
@@ -185,6 +187,14 @@ function showIdle() {
     const cycle = () => { paint(); later(cycle, 4000); };
     later(cycle, 4000);
 
+    if (tvMode) {
+      el.append(feature, h('div', {},
+        h('div', { class: 'overline' }, store.name),
+        h('h1', { class: 'headline' }, t('idle1'), h('br'), t('idle2'), ' ', h('span', { class: 'accent' }, t('idle3'))),
+        h('p', { class: 'lead' }, t('idleSub')),
+      ));
+      return;
+    }
     el.append(
       spinner,
       h('div', {},

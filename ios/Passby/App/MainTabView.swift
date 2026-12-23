@@ -15,6 +15,15 @@ struct MainTabView: View {
     @State private var liveStore: Store?
     @State private var incognitoBlockedStore: Store?
 
+    @State private var automaticScreen: LinkedScreen?
+
+    private var enrolledScreen: LinkedScreen? {
+        guard proximity.source == .bluetooth, let store = proximity.nearbyStoreId,
+              let screen = proximity.scanner.screen(for: store), screen.url != nil,
+              screen.id == account.automaticScreenID else { return nil }
+        return screen
+    }
+
     private var expiringCount: Int {
         account.coupons.filter(\.isExpiringSoon).count
     }
@@ -48,7 +57,7 @@ struct MainTabView: View {
         }
         .animation(.spring(duration: 0.45, bounce: 0.25), value: banner?.id)
         .fullScreenCover(item: $liveStore) { store in
-            LiveSessionView(store: store, account: account)
+            LiveSessionView(store: store, account: account, automaticScreen: automaticScreen)
         }
         .alert("Görünmez moddasın", isPresented: Binding(
             get: { incognitoBlockedStore != nil },
@@ -80,7 +89,15 @@ struct MainTabView: View {
             display.serverURL = url
             Task { await display.checkHealth() }
         }
+        .onChange(of: enrolledScreen?.id) {
+            guard let screen = enrolledScreen, let id = screen.storeId, let store = Catalog.shared.store(id),
+                  UIApplication.shared.applicationState == .active, !account.incognito, liveStore == nil else { return }
+            banner = nil
+            automaticScreen = screen
+            liveStore = store
+        }
         .onChange(of: liveStore) {
+            if liveStore == nil { automaticScreen = nil }
             proximity.hold(liveStore != nil)
         }
         .onChange(of: notifications.pendingStoreId) {

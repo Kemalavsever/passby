@@ -86,6 +86,7 @@ final class LinkScanner: NSObject {
     /// El sıkışma: vitrine bağlan, taze nonce yaz, imzayı oku.
     func requestProof(from screenId: UUID) async throws -> LinkProof {
         guard let central, central.state == .poweredOn, let peripheral = peripherals[screenId] else { throw LinkError.unavailable }
+        guard proofWaiters[screenId] == nil else { throw LinkError.unavailable }
         nonces[screenId] = Self.makeNonce()
         let timeout = Task { [weak self] in
             try? await Task.sleep(for: .seconds(5))
@@ -96,7 +97,7 @@ final class LinkScanner: NSObject {
             proofWaiters[screenId] = continuation
             if peripheral.state == .connected, let characteristic = proofCharacteristic(of: peripheral) {
                 writeNonce(to: peripheral, characteristic: characteristic)
-            } else {
+            } else if peripheral.state == .disconnected {
                 central.connect(peripheral)
             }
         }
@@ -233,7 +234,11 @@ extension LinkScanner: CBCentralManagerDelegate, CBPeripheralDelegate {
         let id = peripheral.identifier
         MainActor.assumeIsolated {
             infoPending.remove(id)
-            finishProof(id, with: .failure(LinkError.failed))
+            if error == nil, proofWaiters[id] != nil {
+                central.connect(peripheral)
+            } else {
+                finishProof(id, with: .failure(LinkError.failed))
+            }
         }
     }
 

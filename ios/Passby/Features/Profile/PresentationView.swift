@@ -25,6 +25,20 @@ struct PresentationView: View {
                         StreetWalkCard()
                     } else {
                         LinkDiagnosticsCard()
+                        if let id = proximity.nearbyStoreId, let screen = proximity.scanner.screen(for: id),
+                           screen.url != nil, account.automaticScreenID != screen.id {
+                            Button("Bu vitrine yaklaşınca profilimi otomatik paylaş") {
+                                account.automaticScreenID = screen.id
+                                session.save()
+                            }
+                            .buttonStyle(.pb(.outline))
+                        }
+                        if account.automaticScreenID != nil {
+                            Button("Otomatik paylaşımı kapat") {
+                                account.automaticScreenID = nil
+                                session.save()
+                            }
+                        }
                     }
                 }
                 VStack(alignment: .leading, spacing: 12) {
@@ -62,7 +76,7 @@ private struct LinkDiagnosticsCard: View {
                 }
             }
             if scanner.screens.isEmpty {
-                Text("Henüz vitrin duyulmadı. Mac'te Passby Vitrin uygulamasını aç ve telefonu yaklaştır.")
+                Text("Henüz vitrin duyulmadı. Vitrinin Bluetooth yayınını başlat ve telefonu yaklaştır.")
                     .font(.pbFootnote)
                     .foregroundStyle(Palette.inkSoft)
                     .fixedSize(horizontal: false, vertical: true)

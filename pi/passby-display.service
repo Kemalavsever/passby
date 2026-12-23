@@ -1,0 +1,15 @@
+[Unit]
+Description=Passby vitrin sunucusu
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=vitrin
+WorkingDirectory=/home/vitrin/passby
+ExecStart=/usr/bin/node /home/vitrin/passby/display/server.mjs
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

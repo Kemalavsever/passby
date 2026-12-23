@@ -10,6 +10,8 @@ struct LiveSessionView: View {
     @Environment(DisplayLink.self) private var display
     @Environment(ProximityEngine.self) private var proximity
 
+    var automaticScreen: LinkedScreen? = nil
+
     enum Phase { case connecting, live }
 
     @State private var phase: Phase = .connecting
@@ -289,8 +291,19 @@ struct LiveSessionView: View {
         var payload = TakeoverPayload(store: store, account: account)
         let started = Date()
         // Bluetooth'ta: vitrinle el sıkış (taze nonce → vitrinin imzası) ve onun sunucusuna bağlan.
-        if let url = proximity.screenURL(for: store.id) { display.serverURL = url }
-        payload.link = await proximity.linkProof(for: store.id)
+        if let screen = automaticScreen {
+            guard let url = screen.url, let proof = try? await proximity.scanner.requestProof(from: screen.id),
+                  !Task.isCancelled, !account.incognito, account.automaticScreenID == screen.id,
+                  proximity.nearbyStoreId == store.id, UIApplication.shared.applicationState == .active else {
+                dismiss()
+                return
+            }
+            display.serverURL = url
+            payload.link = proof
+        } else {
+            if let url = proximity.screenURL(for: store.id) { display.serverURL = url }
+            payload.link = await proximity.linkProof(for: store.id)
+        }
         self.payload = payload
         do {
             let response = try await display.takeover(payload)
