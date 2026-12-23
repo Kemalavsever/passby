@@ -7,8 +7,9 @@ import Testing
 
 struct SecurityTests {
     @Test func passwordVerifiesOnlyWithTheRightPassword() {
-        let record = PasswordHasher.makeRecord(password: "vitrin2026")
-        #expect(PasswordHasher.verify("vitrin2026", against: record))
+        let password = UUID().uuidString
+        let record = PasswordHasher.makeRecord(password: password)
+        #expect(PasswordHasher.verify(password, against: record))
         #expect(!PasswordHasher.verify("yanlis1234", against: record))
         #expect(record.algorithm == "PBKDF2-SHA256")
         #expect(record.salt.count == 16)
@@ -36,7 +37,7 @@ struct SecurityTests {
         #expect(!AuthValidator.isAcceptable("kisa1"))
         #expect(!AuthValidator.isAcceptable("sadeceharf"))
         #expect(!AuthValidator.isAcceptable("12345678"))
-        #expect(AuthValidator.isAcceptable("vitrin2026"))
+        #expect(AuthValidator.isAcceptable("abcdefg1"))
         #expect(AuthValidator.strength("") == 0)
         #expect(AuthValidator.strength("Vitrin-2026!") == 3)
     }

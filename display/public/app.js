@@ -1,3 +1,4 @@
+import { tvHeaders } from './phone-camera.js';
 // Passby vitrin ekranı — durum makinesi.
 // Durumlar: bekleme → karşılama → görünümler ↔ sanal deneme → çark → kupon → veda → bekleme
 
@@ -446,8 +447,44 @@ function mirrorPanel(m) {
   );
 }
 
+async function showFit(state) {
+  if (!mirrorUI) return;
+  const frame = mirrorUI.countdown.parentElement;
+  frame.querySelector('.fit-result')?.remove();
+  if (!state) return;
+  const overlay = h('div', { class: 'fit-result' });
+  frame.append(overlay);
+  if (state === 'countdown') {
+    overlay.textContent = '3';
+    later(() => { overlay.textContent = '2'; }, 1000);
+    later(() => { overlay.textContent = '1'; }, 2000);
+  } else if (state === 'processing') {
+    overlay.textContent = 'Fotoğrafın hazırlanıyor…';
+  } else if (state === 'ready') {
+    try {
+      const response = await fetch(`/api/fit?sessionId=${encodeURIComponent(session.id)}`, { headers: tvHeaders() });
+      if (!response.ok || response.headers.get('Content-Type') !== 'image/jpeg') throw new Error();
+      const image = new Image();
+      const src = URL.createObjectURL(await response.blob());
+      image.onload = image.onerror = () => URL.revokeObjectURL(src);
+      image.src = src;
+      overlay.replaceChildren(image, h('small', {}, 'Yapay zekâ ile sanal deneme'));
+      overlay.classList.add('ready');
+    } catch {
+      overlay.textContent = 'Sonucu telefondan görüntüle';
+    }
+  } else {
+    overlay.textContent = 'Deneme tamamlanamadı';
+    later(() => overlay.remove(), 4000);
+  }
+}
+
 function showMirror() {
   const m = session.mirror;
+  if (mirrorUI && (mirrorUI.sessionId !== session.id || mirrorUI.phone !== m.phone)) {
+    mirrorUI.mirror.stop();
+    mirrorUI = null;
+  }
   if (mirrorUI) {
     mirrorUI.panel.replaceWith((mirrorUI.panel = mirrorPanel(m)));
     mirrorUI.mirror.setPieces(m.pieces);
@@ -470,23 +507,25 @@ function showMirror() {
         h('div', { class: 'mirror-badge' }, h('i'), t('mirrorLive')),
         status,
         countdown,
-        h('div', { class: 'mirror-privacy' }, t('mirrorPrivacy')),
+        h('div', { class: 'mirror-privacy' }, t(m.phone ? 'phonePrivacy' : 'mirrorPrivacy')),
       ),
       panel,
     );
   });
   const mirror = createMirror({
     canvas,
+    phoneSession: m.phone ? session.id : null,
     testImage: params.get('mirrorTest'),
     onStatus: (key) => {
-      const text = key === 'live' && !mirror.isReady() ? t('mirrorPreparing') : key === 'live' ? '' : t(`mirror_${key}`);
+      const text = key === 'live' && !m.phone && !mirror.isReady() ? t('mirrorPreparing') : key === 'live' ? '' : t(`mirror_${key}`);
       if (status.textContent !== text) status.textContent = text;
       status.classList.toggle('hidden', !text);
     },
   });
-  mirrorUI = { mirror, panel, lastSnapshotSeq: m.snapshotSeq, countdown };
+  mirrorUI = { sessionId: session.id, phone: m.phone, mirror, panel, lastSnapshotSeq: m.snapshotSeq, countdown };
   mirror.setPieces(m.pieces);
   mirror.start();
+  if (session.fitState) showFit(session.fitState);
 }
 
 function takeSnapshot() {
@@ -506,7 +545,7 @@ function takeSnapshot() {
     ui.countdown.classList.add('flash');
     later(() => ui.countdown.classList.remove('flash'), 400);
     const image = ui.mirror.snapshot(`${session.mirror.brand} × Passby · ${session.mirror.title ? pick(session.mirror.title) : ''}`);
-    fetch('/api/snapshot', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sessionId, image }) });
+    fetch('/api/snapshot', { method: 'POST', headers: { ...tvHeaders(), 'Content-Type': 'application/json' }, body: JSON.stringify({ sessionId, image }) });
   };
   tick();
 }
@@ -549,6 +588,11 @@ function handle(event) {
       session.coupon = event.coupon;
       session.game = 'done';
       landWheel(event.prizeIndex, showCoupon);
+      break;
+    case 'fit':
+      if (!session) return;
+      session.fitState = event.state;
+      showFit(event.state);
       break;
     case 'mirror':
       if (!session) return;

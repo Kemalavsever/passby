@@ -53,13 +53,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Passby uses the camera to read the QR code on a store window screen and connect to it. No images are stored."
+            "value" : "Passby scans QR codes and sends front camera frames over Wi-Fi to the display when Live Mirror is open."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Passby, vitrin ekranındaki QR kodu okuyup o vitrine bağlanmak için kamerayı kullanır. Görüntü kaydedilmez."
+            "value" : "Passby QR kodlarını okur ve Canlı Ayna açıldığında ön kamera görüntüsünü Wi-Fi üzerinden vitrine aktarır."
           }
         }
       }

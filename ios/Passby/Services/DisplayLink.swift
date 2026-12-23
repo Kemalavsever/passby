@@ -1,3 +1,4 @@
+import AVFoundation
 import Foundation
 import Network
 import Observation
@@ -14,6 +15,7 @@ enum DisplayHealth: Equatable {
 }
 
 struct TakeoverResponse: Decodable {
+    let cameraKey: String?
     let sessionId: String
     let looks: [RankedLook]
     /// "bluetooth": sunucu el sıkışma imzasını doğruladı.
@@ -182,12 +184,61 @@ final class DisplayLink {
 
     // MARK: Oturum
 
+    private let camera = PhoneCamera()
+    private var cameraKey: String?
+    private var owner: String?
+    private var cameraGeneration = UUID()
+    var cameraError: String?
+    private(set) var cameraActive = false
+
+    func stopCamera() {
+        cameraGeneration = UUID()
+        cameraActive = false
+        camera.stop()
+    }
+
     func takeover(_ payload: TakeoverPayload) async throws -> TakeoverResponse {
-        try await post("api/takeover", body: payload)
+        stopCamera()
+        cameraError = nil
+        let response: TakeoverResponse = try await post("api/takeover", body: payload)
+        cameraKey = response.cameraKey
+        owner = response.sessionId
+        return response
     }
 
     func send(_ action: String, sessionId: String, args: [String: String]? = nil) async throws -> ActionResponse {
-        try await post("api/action", body: ActionRequest(sessionId: sessionId, action: action, args: args))
+        var options = args ?? [:]
+        let wantsCamera = action == "mirror.on" || (action == "tryon" && options["camera"] == "phone")
+        if ["end", "spin", "mirror.off", "next", "prev", "tryon", "mirror.on"].contains(action) {
+            stopCamera()
+        }
+        let token = cameraGeneration
+        if wantsCamera {
+            cameraError = nil
+            guard owner == sessionId, cameraKey != nil else {
+                cameraError = "Pi’deki PassBy sunucusunu güncelleyin."
+                throw URLError(.unsupportedURL)
+            }
+            guard await AVCaptureDevice.requestAccess(for: .video) else {
+                cameraError = "Ayarlar → PassBy bölümünde kamera iznini açın."
+                throw URLError(.noPermissionsToReadFile)
+            }
+            guard token == cameraGeneration else { throw CancellationError() }
+            options["camera"] = "phone"
+        }
+        let response: ActionResponse = try await post("api/action", body: ActionRequest(sessionId: sessionId, action: action, args: options))
+        if wantsCamera, token == cameraGeneration, response.mirror?.on == true,
+           let baseURL, let cameraKey {
+            cameraActive = true
+            camera.start(base: baseURL, sessionID: sessionId, key: cameraKey) { [weak self] in
+                Task { @MainActor in
+                    guard let self, self.cameraGeneration == token else { return }
+                    self.stopCamera()
+                    self.cameraError = "Kamera bağlantısı kesildi. Aynayı kapatıp tekrar açın."
+                }
+            }
+        }
+        return response
     }
 
     /// Canlı Ayna markaları (Koton kadın, Kiğılı erkek) ve hazır kombinleri.
@@ -195,6 +246,21 @@ final class DisplayLink {
         guard let base = baseURL else { throw URLError(.badURL) }
         let (data, _) = try await URLSession.shared.data(from: base.appending(path: "api/brands"))
         return try JSONDecoder().decode(MirrorBrandsDTO.self, from: data).brands
+    }
+
+    func fitRequest(sessionId: String, method: String, itemId: String? = nil, provider: String = "local") async throws -> (Data, HTTPURLResponse) {
+        guard let baseURL, let cameraKey, owner == sessionId else { throw URLError(.badURL) }
+        let url = baseURL.appending(path: "api/fit").appending(queryItems: [URLQueryItem(name: "sessionId", value: sessionId)])
+        var request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 12)
+        request.httpMethod = method
+        request.setValue(cameraKey, forHTTPHeaderField: "X-Passby-Camera")
+        if let itemId {
+            request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+            request.httpBody = try JSONEncoder().encode(["itemId": itemId, "provider": provider])
+        }
+        let (data, response) = try await URLSession.shared.data(for: request)
+        guard let http = response as? HTTPURLResponse else { throw URLError(.badServerResponse) }
+        return (data, http)
     }
 
     /// Vitrinin çektiği ayna fotoğrafı; hazır olana kadar (en fazla ~10 sn) bekler.
@@ -205,7 +271,9 @@ final class DisplayLink {
             URLQueryItem(name: "after", value: String(rev)),
         ])
         for _ in 0..<20 {
-            if let (data, response) = try? await URLSession.shared.data(from: url),
+            var request = URLRequest(url: url)
+            request.setValue(cameraKey, forHTTPHeaderField: "X-Passby-Camera")
+            if let (data, response) = try? await URLSession.shared.data(for: request),
                (response as? HTTPURLResponse)?.statusCode == 200 {
                 return data
             }

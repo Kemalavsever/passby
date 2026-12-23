@@ -16,6 +16,27 @@ struct MirrorCard: View {
     @State private var failed = false
     @State private var photo: MirrorPhoto?
     @State private var waitingPhoto = false
+    @State private var selectedSlot: String?
+    @State private var fitMessage: String?
+    @State private var fitTask: Task<Void, Never>?
+    @State private var fitResult = false
+    @State private var provider = "local"
+
+    private var providerName: String {
+        switch provider {
+        case "openai": "OpenAI"
+        case "fashn": "FASHN"
+        default: "Mac"
+        }
+    }
+
+    private var fitNotice: String {
+        switch provider {
+        case "openai": "Tek kare ve ürün görseli OpenAI’a gönderilir. GPT Image 2.6 Flare orta kalitede bir sonuç üretir. API kullanımı ücretlidir."
+        case "fashn": "Tek kare ve ürün görseli FASHN’a gönderilir. Her sonuç 1 kredi kullanır."
+        default: "Fotoğrafın seçilen ürünle bu ağdaki Mac’te işlenir."
+        }
+    }
 
     private var isOn: Bool { state?.on == true }
     private var brandId: String? { state?.brandId ?? selectedBrand }
@@ -24,10 +45,10 @@ struct MirrorCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
             header
-            brandPicker
+            brandPicker.disabled(waitingPhoto)
             if isOn, let state {
-                comboChips
-                pieces(state)
+                comboChips.disabled(waitingPhoto)
+                pieces(state).disabled(waitingPhoto)
                 HStack {
                     Text("Kombin toplamı")
                         .font(.system(.subheadline, weight: .semibold))
@@ -37,26 +58,60 @@ struct MirrorCard: View {
                         .font(.pbNumber(22))
                         .foregroundStyle(.white)
                 }
+                let garments = state.pieces.filter { $0.render }
+                if let item = garments.first(where: { $0.slot == selectedSlot }) ?? garments.first {
+                    Picker("Denenecek ürün", selection: Binding(get: { item.slot }, set: { selectedSlot = $0 })) {
+                        ForEach(garments, id: \.slot) { piece in
+                            Text(verbatim: piece.item.title).tag(piece.slot)
+                        }
+                    }
+                    .tint(.white)
+                    .disabled(waitingPhoto)
+                    Picker("Deneme motoru", selection: $provider) {
+                        Text("Mac").tag("local")
+                        Text("OpenAI Flare").tag("openai")
+                        Text("FASHN").tag("fashn")
+                    }
+                    .pickerStyle(.segmented)
+                    .environment(\.colorScheme, .dark)
+                    .disabled(waitingPhoto)
+                    .onChange(of: provider) { fitMessage = nil }
+                    Text(verbatim: fitNotice + " Sonuç telefonda ve TV’de görünür.")
+                        .font(.pbFootnote).foregroundStyle(.white.opacity(0.75))
+                    if waitingPhoto && fitTask != nil {
+                        ProgressView().tint(.white)
+                        Button("Denemeyi iptal et", action: cancelFit).foregroundStyle(.white)
+                    } else {
+                        Button { startFit(item) } label: {
+                            Label("Fotoğraf çek ve yapay zekâyla dene", systemImage: "sparkles")
+                        }
+                        .buttonStyle(.pb(.volt))
+                        .disabled(waitingPhoto || busy)
+                    }
+                    if let fitMessage {
+                        Text(verbatim: fitMessage).font(.pbFootnote).foregroundStyle(.white)
+                    }
+                }
                 Button(action: takePhoto) {
-                    Label(waitingPhoto ? "Vitrine bak: 3… 2… 1…" : "Fotoğrafımı çek", systemImage: "camera.fill")
+                    Label(waitingPhoto && fitTask == nil ? "Vitrine bak: 3… 2… 1…" : "Normal fotoğraf çek", systemImage: "camera.fill")
                 }
                 .buttonStyle(.pb(.volt))
                 .disabled(waitingPhoto)
-                Button("Aynayı kapat") { Task { await send("mirror.off") } }
+                Button("Aynayı kapat") { cancelFit(); Task { await send("mirror.off") } }
                     .buttonStyle(.pb(.ghost, compact: true))
                     .frame(maxWidth: .infinity)
             } else {
-                Label("Vitrinin kamerası seni yalnızca bu ekranda gösterir. Görüntü kaydedilmez; işleme vitrinde yapılır.", systemImage: "lock.fill")
+                Label("Ön kamera görüntün Wi-Fi üzerinden Pi’ye ve eşleştirilen ekrana aktarılır. Telefonu dik tut.", systemImage: "lock.fill")
                     .font(.pbFootnote)
                     .foregroundStyle(.white.opacity(0.65))
                     .fixedSize(horizontal: false, vertical: true)
                 Button { Task { await send("mirror.on", args: brandId.map { ["brand": $0] }) } } label: {
-                    Label("Kamerayı aç, üzerimde gör", systemImage: "person.crop.rectangle.badge.plus")
+                    Label("Ön kamerayı aç, üzerimde gör", systemImage: "person.crop.rectangle.badge.plus")
                 }
                 .buttonStyle(.pb(.volt))
                 .disabled(busy)
             }
-            if failed {
+            if failed && display.cameraError == nil {
                 Text("Vitrine ulaşılamadı, tekrar dene.")
                     .font(.pbFootnote)
                     .foregroundStyle(Palette.primary)
@@ -69,7 +124,13 @@ struct MirrorCard: View {
             brands = (try? await display.mirrorBrands()) ?? []
             selectedBrand = brands.first { $0.id == storeId }?.id ?? brands.first?.id
         }
-        .sheet(item: $photo) { MirrorPhotoSheet(photo: $0) }
+        .onChange(of: display.cameraActive) {
+            if !display.cameraActive { state = nil }
+        }
+        .sheet(item: $photo, onDismiss: {
+            if fitResult { cancelFit() }
+        }) { MirrorPhotoSheet(photo: $0) }
+        .onDisappear { fitTask?.cancel() }
         .animation(.snappy, value: state)
         .sensoryFeedback(.success, trigger: photo?.id)
     }
@@ -191,6 +252,71 @@ struct MirrorCard: View {
         } catch {
             failed = true
         }
+    }
+
+    private func cancelFit() {
+        guard fitTask != nil || fitResult else { return }
+        fitTask?.cancel()
+        fitTask = nil
+        fitResult = false
+        waitingPhoto = false
+        fitMessage = nil
+        Task { _ = try? await display.fitRequest(sessionId: sessionId, method: "DELETE") }
+    }
+
+    private func startFit(_ piece: MirrorPiece) {
+        waitingPhoto = true
+        fitMessage = "Kameraya bak. Fotoğraf 3 saniye içinde çekilecek."
+        fitTask = Task {
+            defer {
+                if !Task.isCancelled {
+                    waitingPhoto = false
+                    fitTask = nil
+                }
+            }
+            do {
+                let (_, response) = try await display.fitRequest(sessionId: sessionId, method: "POST", itemId: piece.item.id, provider: provider)
+                guard response.statusCode == 202 else {
+                    switch response.statusCode {
+                    case 403: fitMessage = "Bulut denemesi için vitrine Bluetooth ile yeniden bağlan."
+                    case 501: fitMessage = "Pi’de \(providerName) API anahtarı eksik."
+                    case 503: fitMessage = "Mac’te Ayna.command dosyasını açıp hazır olmasını bekle."
+                    case 409: fitMessage = "Başka bir fotoğraf işleniyor. Biraz sonra tekrar dene."
+                    default: fitMessage = "Kamera görüntüsünü ve seçtiğin ürünü kontrol et."
+                    }
+                    return
+                }
+                for _ in 0..<155 {
+                    try await Task.sleep(for: .seconds(2))
+                    let (data, reply) = try await display.fitRequest(sessionId: sessionId, method: "GET")
+                    try Task.checkCancellation()
+                    guard reply.statusCode == 200 else { throw URLError(.badServerResponse) }
+                    if reply.mimeType == "image/jpeg", let image = UIImage(data: data) {
+                        fitResult = true
+                        fitMessage = nil
+                        photo = MirrorPhoto(image: image, title: piece.item.title, pieces: [piece])
+                        return
+                    }
+                    let status = try JSONDecoder().decode(FitStatus.self, from: data)
+                    if status.state == "processing" {
+                        fitMessage = "Fotoğrafın hazırlanıyor (\(providerName))…"
+                    } else if status.state == "failed", let message = status.message {
+                        fitMessage = message
+                        return
+                    } else if status.state != "countdown" {
+                        throw URLError(.cannotDecodeContentData)
+                    }
+                }
+                throw URLError(.timedOut)
+            } catch {
+                if !Task.isCancelled { fitMessage = provider != "local" ? "\(providerName) denemesi tamamlanamadı. İnterneti, API anahtarını ve krediyi kontrol et." : "Deneme tamamlanamadı. Mac bağlantısını kontrol edip tekrar dene." }
+            }
+        }
+    }
+
+    private struct FitStatus: Decodable {
+        let state: String?
+        let message: String?
     }
 
     private func takePhoto() {

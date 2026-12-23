@@ -54,4 +54,10 @@ Mac'te bu kopyadaki `ios/Passby.xcodeproj` projesini Xcode ile aç, Signing & Ca
 
 Pi'nin yanında **Bu vitrine yaklaşınca profilimi otomatik paylaş** seçeneğine dokun. Seçim bu hesaba ve telefondaki bu Bluetooth cihaz kimliğine kaydedilir. Uygulama ön planda ve görünmez mod kapalıyken yaklaşma oturumu başlatır. İlk denemede TV'de karşılama ve önerileri, iPhone'da **Bluetooth ile doğrulandı** durumunu kontrol et. Oturumu bitirip uzaklaş, yakınlık göstergesi temizlenince tekrar yaklaş. Sunum ayarından otomatik paylaşımı kapatabilirsin.
 
-TV'de bekleme ekranı açık kalıyorsa iPhone tarayıcısından Pi'nin IP adresinde `/api/health` yolunu açarak Wi-Fi erişimini kontrol et. Sunum ekranında yayın görülemiyorsa Pi'de `bluetoothctl show` ile Powered durumunu kontrol et. Yerel HTTP kurulumunu güvendiğin bir demo ağında çalıştır. Kameralı canlı ayna bu kablosuz vitrin kurulumunun dışında kalır.
+TV'de bekleme ekranı açık kalıyorsa iPhone tarayıcısından Pi'nin IP adresinde `/api/health` yolunu açarak Wi-Fi erişimini kontrol et. Sunum ekranında yayın görülemiyorsa Pi'de `bluetoothctl show` ile Powered durumunu kontrol et. Yerel HTTP kurulumunu güvendiğin bir demo ağında çalıştır. Canlı kamera kareleri bu ağda HTTP üzerinden taşınır.
+
+## iPhone ön kamerasıyla Canlı Ayna
+
+Güncel sunucuyu ve iPhone uygulamasını birlikte kullan. Vitrin sunucusunun başlangıçta yazdırdığı altı haneli TV kodunu al. TV sayfasını yenile, iPhone’da vitrin oturumu aç ve Canlı Ayna kartındaki “Ön kamerayı aç, üzerimde gör” düğmesine dokun. Kamera iznini ver ve telefonu dik tut. TV’de çıkan kutuya kodu yazıp Eşleştir’i seç. Kod aynı sekmede sunucu yeniden başlayana kadar geçerlidir.
+
+Aynayı kapatınca veya uygulama arka plana geçince aktarım durur. Pi son kareyi en fazla iki saniye bellekte tutar. Fotoğrafımı çek seçeneği ayrıca oluşan fotoğrafı oturum süresince bellekte tutar. Kıyafet bindirmesi için önceden hazırlanmış kıyafet dosyaları ve tarayıcıda çalışan poz modeli gerekir. Pi üzerinde Mac’e özel kıyafet hazırlama işlemi çalışmaz.

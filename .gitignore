@@ -11,3 +11,4 @@ display/.metrics.json
 display/.coupons.json
 .claude/settings.local.json
 *.xcuserstate
+pi/.pi-hosts

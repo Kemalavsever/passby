@@ -1,3 +1,4 @@
+import { receiveCamera } from './phone-camera.js';
 // Canlı Ayna — kamera görüntüsü üzerinde gerçek zamanlı, çok açılı kıyafet giydirme.
 //
 // 1) Kıyafet hazırlama (her ürün, her açı): marka (Koton, Kiğılı) ürün fotoğraflarında (manken üzerinde; önden, yandan,
@@ -9,8 +10,7 @@
 //    her parça, kendi kemiğine üç nokta eşlemesiyle (afin) ayrı ayrı oturtulur → kollar ve bacaklar
 //    kullanıcının hareketini izler. Ayna olduğu için görüntü yatay çevrilir.
 //
-// Kamera görüntüsü bu cihazdan çıkmaz; yalnızca kullanıcı telefondan isterse tek bir fotoğraf
-// vitrin sunucusuna (aynı cihaz) iletilir.
+// Telefon modunda son kare Pi üzerinden gelir. Diğer vitrinler yerel kamerayı kullanır.
 
 const VISION = 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.0.1';
 const MODELS = 'https://storage.googleapis.com/mediapipe-models/pose_landmarker';
@@ -360,7 +360,7 @@ async function loadPrepared(json) {
  * @param canvas çizim tuvali
  * @param testImage (isteğe bağlı) kamera yerine sabit bir fotoğraf — kamerasız geliştirme/test için
  */
-export function createMirror({ canvas, onStatus = () => {}, testImage = null }) {
+export function createMirror({ canvas, phoneSession = null, onStatus = () => {}, testImage = null }) {
   const ctx = canvas.getContext('2d');
   const video = document.createElement('video');
   video.muted = true;
@@ -380,19 +380,27 @@ export function createMirror({ canvas, onStatus = () => {}, testImage = null }) 
   let maxUserRatio = 0;
   let facingBack = false;
   let still = null;
+  let stopPhone;
   let stillLandmarks = null;
 
   async function start() {
     running = true;
     onStatus('loading');
+    if (phoneSession) {
+      stopPhone = receiveCamera(phoneSession, canvas, (image) => {
+        still = image;
+        loop();
+      }, onStatus);
+    }
     try {
       pose = { video: await loadVideoPose() };
     } catch (e) {
       diag('model yüklenemedi', e);
-      onStatus('modelError');
+      if (!phoneSession) onStatus('modelError');
       return;
     }
     if (!running) return;
+    if (phoneSession) return;
     if (testImage) {
       still = await loadImage(testImage);
       pose.video.detectForVideo(still, performance.now(), (result) => { stillLandmarks = result.landmarks?.[0] ?? null; });
@@ -416,6 +424,7 @@ export function createMirror({ canvas, onStatus = () => {}, testImage = null }) 
 
   function stop() {
     running = false;
+    stopPhone?.();
     cancelAnimationFrame(raf);
     stream?.getTracks().forEach((t) => t.stop());
     stream = null;
@@ -467,7 +476,7 @@ export function createMirror({ canvas, onStatus = () => {}, testImage = null }) 
   function coverRect() {
     const vw = still ? still.naturalWidth : video.videoWidth;
     const vh = still ? still.naturalHeight : video.videoHeight;
-    const scale = Math.max(canvas.width / vw, canvas.height / vh);
+    const scale = phoneSession ? Math.min(canvas.width / vw, canvas.height / vh) : Math.max(canvas.width / vw, canvas.height / vh);
     return { scale, ox: (canvas.width - vw * scale) / 2, oy: (canvas.height - vh * scale) / 2, vw, vh };
   }
 
@@ -510,7 +519,7 @@ export function createMirror({ canvas, onStatus = () => {}, testImage = null }) 
 
   function loop() {
     if (!running) return;
-    raf = requestAnimationFrame(loop);
+    if (!phoneSession) raf = requestAnimationFrame(loop);
     if (!still && video.readyState < 2) return;
     const r = coverRect();
     ctx.save();
@@ -520,10 +529,17 @@ export function createMirror({ canvas, onStatus = () => {}, testImage = null }) 
     ctx.restore();
 
     let found = still ? stillLandmarks : null;
-    if (!still) {
-      pose.video.detectForVideo(video, performance.now(), (result) => {
-        found = result.landmarks?.[0] ?? null;
-      });
+    if (phoneSession && !pose) return onStatus('live');
+    if (!still || phoneSession) {
+      try {
+        pose.video.detectForVideo(still ?? video, performance.now(), (result) => {
+          found = result.landmarks?.[0] ?? null;
+        });
+      } catch (error) {
+        if (!phoneSession) throw error;
+        pose = null;
+        return onStatus('live');
+      }
     }
     if (!found) {
       if (performance.now() - lastSeen > 800) {

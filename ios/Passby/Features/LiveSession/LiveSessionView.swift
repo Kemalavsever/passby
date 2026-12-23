@@ -5,6 +5,7 @@ struct LiveSessionView: View {
     let store: Store
     @Bindable var account: Account
 
+    @Environment(\.scenePhase) private var scenePhase
     @Environment(\.dismiss) private var dismiss
     @Environment(AppSession.self) private var session
     @Environment(DisplayLink.self) private var display
@@ -50,6 +51,18 @@ struct LiveSessionView: View {
         .pbScreenBackground()
         .animation(.spring(duration: 0.5), value: phase)
         .task { await connect() }
+        .onDisappear { display.stopCamera() }
+        .onChange(of: scenePhase) {
+            if scenePhase == .background {
+                display.stopCamera()
+                send("mirror.off")
+            }
+        }
+        .alert("Telefon kamerası", isPresented: Binding(
+            get: { display.cameraError != nil },
+            set: { if !$0 { display.cameraError = nil } }
+        )) { Button("Tamam") { display.cameraError = nil } }
+        message: { Text(display.cameraError ?? "") }
         .sensoryFeedback(.success, trigger: phase == .live)
     }
 
@@ -163,7 +176,7 @@ struct LiveSessionView: View {
                 Button {
                     toggleTryOn()
                 } label: {
-                    Label(tryOn ? "Denemeyi kapat" : (look.imageURL != nil ? "Vitrin kamerasında üzerimde dene" : "Üzerimde dene"),
+                    Label(tryOn ? "Denemeyi kapat" : (look.imageURL != nil ? "Ön kamerayla üzerimde dene" : "Üzerimde dene"),
                           systemImage: tryOn ? "xmark" : "person.crop.rectangle")
                 }
                 .buttonStyle(.pb(tryOn ? .outline : .secondary))
@@ -349,6 +362,7 @@ struct LiveSessionView: View {
         withAnimation(.spring(duration: 0.4)) {
             index = (index + delta + looks.count) % looks.count
         }
+        tryOn = false
         send(delta > 0 ? "next" : "prev")
         recordView()
         if tryOn { recordTryOn() }
@@ -357,7 +371,15 @@ struct LiveSessionView: View {
     private func toggleTryOn() {
         withAnimation(.spring(duration: 0.45)) { tryOn.toggle() }
         if tryOn { recordTryOn() }
-        send("tryon")
+        if deliveredToDisplay, let sessionId, currentLook?.imageURL != nil {
+            let options = tryOn ? ["camera": "phone"] : [:]
+            Task {
+                let response = try? await display.send("tryon", sessionId: sessionId, args: options)
+                tryOn = response?.tryOn ?? false
+            }
+        } else {
+            send("tryon")
+        }
     }
 
     private func spin() {

@@ -884,6 +884,9 @@
         }
       }
     },
+    "Bu vitrine yaklaşınca profilimi otomatik paylaş" : {
+
+    },
     "Bugüne kadarki etkinliklerin artık önerilerde kullanılmaz. Kuponların ve puanların etkilenmez." : {
       "localizations" : {
         "en" : {
@@ -1715,6 +1718,7 @@
       }
     },
     "Henüz vitrin duyulmadı. Mac'te Passby Vitrin uygulamasını aç ve telefonu yaklaştır." : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1723,6 +1727,9 @@
           }
         }
       }
+    },
+    "Henüz vitrin duyulmadı. Vitrinin Bluetooth yayınını başlat ve telefonu yaklaştır." : {
+
     },
     "Hepsi isteğe bağlı; ne verdiysen o kadar çalışır." : {
       "localizations" : {
@@ -2783,6 +2790,9 @@
           }
         }
       }
+    },
+    "Otomatik paylaşımı kapat" : {
+
     },
     "Oturumu bitir" : {
       "localizations" : {

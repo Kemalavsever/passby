@@ -7,7 +7,8 @@
 // `_passby._tcp` olarak yayınlar; aynı Wi‑Fi'daki telefonlar otomatik bulur.
 
 import { spawn } from 'node:child_process';
-import { randomBytes, randomUUID } from 'node:crypto';
+import { createTryOn } from './tryon.mjs';
+import { randomBytes, randomUUID, randomInt } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import http from 'node:http';
 import os from 'node:os';
@@ -17,6 +18,11 @@ import * as brands from './brands/index.mjs';
 import { createGarments } from './garments.mjs';
 import { createLinkVerifier, loadSecret } from './link.mjs';
 import { createCouponBook, createMetrics, FUNNEL, nfcToken, QR_WINDOW_MS, qrToken, startTunnel, verifyNfcToken, verifyQrToken } from './walkup.mjs';
+
+const tvCode = String(randomInt(100000, 1000000));
+const tvKey = randomUUID();
+const tvAttempts = new Map();
+const isTV = (req) => req.headers['x-passby-tv'] === tvKey;
 
 const PORT = Number(process.env.PORT || 8787);
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -169,6 +175,7 @@ function publicState(session) {
       verified: session.verified,
       channel: session.channel,
       mirror: mirrorView(session),
+      fitState: session.fitState,
     },
   };
 }
@@ -219,6 +226,7 @@ function mirrorView(session) {
   }).filter((p) => p.item);
   return {
     on: m.on,
+    phone: m.phone === true,
     brandId: b.id,
     brand: b.name,
     gender: b.gender,
@@ -253,6 +261,7 @@ function activeSession(storeId) {
 
 function endSession(session, reason = 'end') {
   if (!sessions.has(session.id)) return;
+  fit.cancel(session);
   sessions.delete(session.id);
   clearTimeout(session.timer);
   broadcast(session.storeId, { type: 'end', reason, channel: session.channel, firstName: session.profile.firstName ?? null, locale: session.locale });
@@ -261,7 +270,7 @@ function endSession(session, reason = 'end') {
 
 function touch(session) {
   clearTimeout(session.timer);
-  session.timer = setTimeout(() => endSession(session, 'timeout'), SESSION_TIMEOUT_MS);
+  session.timer = setTimeout(() => endSession(session, 'timeout'), session.fitState === 'processing' ? 330000 : SESSION_TIMEOUT_MS);
 }
 
 /**
@@ -285,6 +294,7 @@ function startSession({ storeId, level, locale, device, profile, channel = 'app'
     channel,
     mirror: { on: false, brandId: null, comboId: null, pieces: [], snapshotSeq: 0, snapshotRev: 0 },
     snapshot: null,
+    cameraKey: randomUUID(),
     startedAt: Date.now(),
   };
   session.looks = recommend(storeId, session.profile);
@@ -299,6 +309,10 @@ function startSession({ storeId, level, locale, device, profile, channel = 'app'
 function handleAction(session, action, args = {}) {
   touch(session);
   const n = session.looks.length;
+  if (['mirror.off', 'mirror.on', 'mirror.brand', 'mirror.swap', 'mirror.combo', 'next', 'prev', 'spin', 'tryon'].includes(action) && session.fitState) {
+    fit.cancel(session);
+    broadcast(session.storeId, { type: 'fit', state: null });
+  }
   const mirrorResult = () => {
     broadcast(session.storeId, { type: 'mirror', mirror: mirrorView(session) });
     return { ok: true, mirror: mirrorView(session) };
@@ -309,12 +323,15 @@ function handleAction(session, action, args = {}) {
       if (args.brand ? !setCombo(session, null, String(args.brand)) : !session.mirror.comboId && !setCombo(session, null, fallbackBrand)) {
         return { ok: false, error: 'feed_unavailable' };
       }
+      session.mirror.phone = args.camera === 'phone';
+      session.frame = null;
       session.mirror.on = true;
       session.tryOn = false;
       log(`🪞 canlı ayna açıldı  ${session.storeId}  (${session.mirror.comboId})`);
       return mirrorResult();
     case 'mirror.off':
       session.mirror.on = false;
+      session.frame = null;
       return mirrorResult();
     case 'mirror.brand':
       if (!setCombo(session, null, String(args.brand ?? ''))) return { ok: false, error: 'unknown brand' };
@@ -346,6 +363,8 @@ function handleAction(session, action, args = {}) {
       const look = catalog.looks.find((l) => l.id === session.looks[session.index]?.id);
       if (look?.image) {
         session.tryOn = !session.tryOn;
+        session.mirror.phone = args.camera === 'phone';
+        session.frame = null;
         session.mirror.on = session.tryOn;
         if (session.tryOn) {
           session.mirror.brandId = look.store;
@@ -362,6 +381,8 @@ function handleAction(session, action, args = {}) {
     case 'spin':
       if (session.game === 'spinning') return { ok: true };
       metrics.count(session.storeId, 'spins');
+      session.mirror.on = false;
+      session.frame = null;
       session.game = 'spinning';
       session.tryOn = false;
       broadcast(session.storeId, { type: 'spin' });
@@ -478,10 +499,12 @@ const DEMO_PROFILE = {
   categories: ['outerwear', 'tops'],
 };
 
+const fit = createTryOn({ sessions, mirrorView, broadcast, touch, readBody, sendJSON, isLocal, isTV });
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://${req.headers.host ?? 'localhost'}`);
   const { pathname } = url;
   try {
+    if (pathname === '/api/fit' || pathname === '/api/fit-worker') return await fit.route(req, res, url);
     if (req.method === 'GET' && pathname === '/api/health') {
       return sendJSON(res, 200, { ok: true, name: os.hostname().replace(/\.local$/, '') + ' · Passby Vitrin', stores: catalog.stores.map((s) => s.id), activeSessions: sessions.size, beacon });
     }
@@ -539,13 +562,59 @@ const server = http.createServer(async (req, res) => {
       const b = brands.brand(pathname.slice('/api/brands/'.length));
       return b ? sendJSON(res, 200, b.view()) : sendJSON(res, 404, { error: 'unknown brand' });
     }
+    if (req.method === 'POST' && pathname === '/api/tv-pair') {
+      const { code } = await readBody(req, 128);
+      const address = req.socket.remoteAddress;
+      const now = Date.now();
+      for (const [ip, attempt] of tvAttempts) if (attempt.until <= now) tvAttempts.delete(ip);
+      const attempt = tvAttempts.get(address) ?? { count: 0, until: now + 60000 };
+      if (attempt.count >= 5) return sendJSON(res, 429, {});
+      if (code !== tvCode) {
+        attempt.count++;
+        tvAttempts.set(address, attempt);
+        return sendJSON(res, 403, {});
+      }
+      tvAttempts.delete(address);
+      return sendJSON(res, 200, { key: tvKey });
+    }
+    if (pathname === '/api/camera') {
+      const id = url.searchParams.get('sessionId');
+      const session = sessions.get(id);
+      if (!session?.mirror.on || !session.mirror.phone) return sendJSON(res, 410, {});
+      if (req.method === 'POST') {
+        if (req.headers['x-passby-camera'] !== session.cameraKey) return sendJSON(res, 403, {});
+        const chunks = [];
+        let size = 0;
+        for await (const chunk of req) {
+          size += chunk.length;
+          if (size > 300000) return sendJSON(res, 413, {});
+          chunks.push(chunk);
+        }
+        const jpeg = Buffer.concat(chunks);
+        if (jpeg[0] !== 255 || jpeg[1] !== 216) return sendJSON(res, 400, {});
+        if (!session.mirror.on || !session.mirror.phone || !sessions.has(id)) return sendJSON(res, 410, {});
+        const frame = { jpeg, stamp: String(Date.now()) };
+        session.frame = frame;
+        clearTimeout(session.frameExpiry);
+        session.frameExpiry = setTimeout(() => { session.frame = null; }, 2000);
+        res.writeHead(204).end();
+        return;
+      }
+      if (req.method === 'GET') {
+        if (!isTV(req)) return sendJSON(res, 403, {});
+        const frame = session.frame;
+        if (!frame || frame.stamp === url.searchParams.get('after')) return res.writeHead(204).end();
+        res.writeHead(200, { 'Content-Type': 'image/jpeg', 'Cache-Control': 'no-store', 'X-Frame': frame.stamp });
+        return res.end(frame.jpeg);
+      }
+    }
     if (req.method === 'POST' && pathname === '/api/snapshot') {
-      // Yalnızca vitrin ekranının kendisi (aynı cihaz) fotoğraf yükleyebilir.
-      if (!isLocal(req)) return sendJSON(res, 403, { error: 'forbidden' });
+      if (!isLocal(req) && !isTV(req)) return sendJSON(res, 403, { error: 'forbidden' });
       const body = await readBody(req, MAX_SNAPSHOT_BYTES);
       const session = sessions.get(body.sessionId);
       const match = /^data:image\/jpeg;base64,([A-Za-z0-9+/=]+)$/.exec(body.image ?? '');
       if (!session || !match) return sendJSON(res, 400, { error: 'bad snapshot' });
+      session.phoneSnapshot = session.mirror.phone;
       session.snapshot = Buffer.from(match[1], 'base64');
       session.mirror.snapshotRev += 1;
       broadcast(session.storeId, { type: 'mirror', mirror: mirrorView(session) });
@@ -555,6 +624,7 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'GET' && pathname === '/api/snapshot') {
       const session = sessions.get(url.searchParams.get('sessionId'));
       const after = Number(url.searchParams.get('after') ?? 0);
+      if (session?.phoneSnapshot && req.headers['x-passby-camera'] !== session.cameraKey) return sendJSON(res, 403, {});
       if (!session?.snapshot || session.mirror.snapshotRev <= after) return sendJSON(res, 404, { error: 'not ready' });
       res.writeHead(200, { 'Content-Type': 'image/jpeg', 'Cache-Control': 'no-store', 'X-Snapshot-Rev': String(session.mirror.snapshotRev) });
       return res.end(session.snapshot);
@@ -590,7 +660,7 @@ const server = http.createServer(async (req, res) => {
         verified = 'bluetooth';
       }
       const session = startSession({ ...body, channel: 'app' }, verified);
-      return sendJSON(res, 200, { sessionId: session.id, looks: session.looks, verified });
+      return sendJSON(res, 200, { sessionId: session.id, looks: session.looks, verified, cameraKey: session.cameraKey });
     }
     if (req.method === 'POST' && pathname === '/api/action') {
       const body = await readBody(req);
@@ -721,6 +791,7 @@ server.listen(PORT, '0.0.0.0', () => {
   const lan = lanAddress();
   const publicURL = `http://${lan ?? 'localhost'}:${PORT}`;
   console.log('\n\x1b[38;5;202m  passby\x1b[0m vitrin sunucusu çalışıyor\n');
+  console.log(`  Telefon kamerası için TV kodu: ${tvCode}`);
   console.log(`  Vitrin ekranları:`);
   for (const store of catalog.stores) console.log(`    ${store.name.padEnd(14)} http://localhost:${PORT}/?store=${store.id}`);
   console.log(`\n  Telefon bu adrese bağlanır: ${publicURL}`);

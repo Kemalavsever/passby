@@ -2,6 +2,8 @@
 
 const STRINGS = {
   tr: {
+    mirror_waitingPhone: 'Telefon kamerası bekleniyor…',
+    phonePrivacy: 'iPhone ön kamerası · Canlı görüntü Wi-Fi üzerinden aktarılıyor.',
     spinWin1: 'Çevir,',
     spinWin2: 'kazan.',
     spinWinSub: 'Ekrana dokun ya da telefon kameranla QR’ı okut.',
@@ -72,6 +74,8 @@ const STRINGS = {
     tickerLive: 'Bu ekran şu an sana özel · Oturum 3 dk hareketsizlikte kapanır',
   },
   en: {
+    mirror_waitingPhone: 'Waiting for phone camera…',
+    phonePrivacy: 'iPhone front camera · Streaming over Wi-Fi.',
     spinWin1: 'Spin,',
     spinWin2: 'win.',
     spinWinSub: 'Tap the screen or scan the QR with your phone camera.',
